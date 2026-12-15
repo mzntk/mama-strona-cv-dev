@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <script>
+    /* Strona 404 bywa serwowana pod dowolnym adresem — ustaw bazę linków na katalog strony
+       (github.io/repo/ lub korzeń własnej domeny), żeby względne linki zawsze działały. */
+    (function () {
+      var parts = location.pathname.split('/');
+      var base = /\.github\.io$/.test(location.hostname) && parts[1] ? '/' + parts[1] + '/' : '/';
+      var b = document.createElement('base');
+      b.href = base;
+      document.head.appendChild(b);
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Nie znaleziono strony – Karina Zontek</title>
+  <meta name="description" content="Nie ma takiej strony. Przejdź do strony głównej CV Kariny Zontek.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#faf6ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#17130e" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+
+  <!-- Motyw i animacje ustawione przed renderem (bez migania) -->
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, m = null;
+      try { t = localStorage.getItem('kz-theme'); m = localStorage.getItem('kz-motion'); } catch (e) {}
+      var mm = function (q) { return !!(window.matchMedia && window.matchMedia(q).matches); };
+      if (t !== 'light' && t !== 'dark') t = mm('(prefers-color-scheme: dark)') ? 'dark' : 'light';
+      d.setAttribute('data-theme', t);
+      d.style.colorScheme = t;
+      d.setAttribute('data-motion', (m === 'off' || mm('(prefers-reduced-motion: reduce)')) ? 'reduce' : 'full');
+      d.className += ' js';
+      var c = t === 'dark' ? '#17130e' : '#faf6ee';
+      var metas = document.querySelectorAll('meta[name="theme-color"]');
+      for (var i = 0; i < metas.length; i++) { metas[i].setAttribute('content', c); metas[i].removeAttribute('media'); }
+      window.addEventListener('pagereveal', function (e) {
+        if (e.viewTransition && d.getAttribute('data-motion') === 'reduce') e.viewTransition.skipTransition();
+      });
+    })();
+  </script>
+
+  <!-- Fonty -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..700,0..100&amp;family=DM+Sans:opsz,wght@9..40,300..700&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..700,0..100&amp;family=DM+Sans:opsz,wght@9..40,300..700&amp;display=swap">
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <script src="assets/js/main.js" defer></script>
+
+</head>
+<body>
+  <a class="skip-link" href="#tresc">Przejdź do treści</a>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="logo" href="./" aria-label="Karina Zontek – strona główna">
+        <span class="logo__mark" aria-hidden="true">KZ</span>
+        <span class="logo__text">Karina Zontek</span>
+      </a>
+
+      <nav class="site-nav" id="menu" aria-label="Główna nawigacja">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="./">Start</a></li>
+          <li><a class="nav__link" href="o-mnie.html">O mnie</a></li>
+          <li><a class="nav__link" href="doswiadczenie.html">Doświadczenie</a></li>
+          <li><a class="nav__link" href="kontakt.html">Kontakt</a></li>
+        </ul>
+        <div class="nav__extra">
+          <div class="nav__theme">
+            <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Włącz ciemny motyw">
+              <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>
+              <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+            </button>
+            <span data-theme-label aria-hidden="true">Ciemny motyw</span>
+          </div>
+          <a class="btn btn--accent" href="assets/cv/Karina-Zontek-CV.pdf" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4.5 20.5h15"/></svg>
+            Pobierz CV (PDF)
+          </a>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Włącz ciemny motyw">
+          <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>
+          <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+        </button>
+        <a class="btn btn--accent btn--sm header__cv" href="assets/cv/Karina-Zontek-CV.pdf" download>Pobierz CV</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="menu" aria-label="Otwórz menu">
+          <span class="menu-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="tresc">
+    <section class="section error-page" aria-labelledby="error-title">
+      <div class="hero__blobs" aria-hidden="true">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+      </div>
+      <div class="container">
+        <p class="error-page__code" aria-hidden="true">404</p>
+        <h1 id="error-title" class="section-title">Tej strony tu nie ma</h1>
+        <p class="lede">Adres mógł się zmienić albo zawierać literówkę. Wszystko, czego szukasz, jest na jednej z czterech stron poniżej.</p>
+        <div class="btn-row section__more">
+          <a class="btn btn--accent" href="./">Strona główna</a>
+          <a class="btn btn--ghost" href="o-mnie.html">O mnie</a>
+          <a class="btn btn--ghost" href="doswiadczenie.html">Doświadczenie</a>
+          <a class="btn btn--ghost" href="kontakt.html">Kontakt</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="logo" href="./" aria-label="Karina Zontek – strona główna">
+            <span class="logo__mark" aria-hidden="true">KZ</span>
+            <span class="logo__text">Karina Zontek</span>
+          </a>
+          <p>Szkolenia, praca z klientem, zarządzanie produktem i własna działalność — od 2007 roku.</p>
+        </div>
+        <nav aria-label="Nawigacja w stopce">
+          <p class="footer__title">Strony</p>
+          <ul class="footer__list" role="list">
+            <li><a href="./"><span>Start</span></a></li>
+            <li><a href="o-mnie.html"><span>O mnie</span></a></li>
+            <li><a href="doswiadczenie.html"><span>Doświadczenie</span></a></li>
+            <li><a href="kontakt.html"><span>Kontakt</span></a></li>
+          </ul>
+        </nav>
+        <div>
+          <p class="footer__title">Kontakt</p>
+          <ul class="footer__list" role="list">
+            <li><a href="tel:+48606615472"><span>606 615 472</span></a></li>
+            <li><a href="mailto:karina.zontek27@gmail.com"><span>karina.zontek27@gmail.com</span></a></li>
+            <li><a href="https://www.linkedin.com/in/karina-zontek/" rel="noopener" target="_blank"><span>LinkedIn</span><span class="sr-only"> (otwiera się w nowej karcie)</span></a></li>
+            <li><a href="https://instagram.com/karina_zontek_naturalnie" rel="noopener" target="_blank"><span>Instagram</span><span class="sr-only"> (otwiera się w nowej karcie)</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Karina Zontek</p>
+        <button class="motion-toggle" type="button" data-motion-toggle aria-pressed="false">
+          <span class="motion-toggle__dot" aria-hidden="true"></span>
+          <span data-motion-label>Wyłącz animacje</span>
+        </button>
+      </div>
+    </div>
+    <a class="btn btn--accent fab-cv" href="assets/cv/Karina-Zontek-CV.pdf" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4.5 20.5h15"/></svg>
+      Pobierz CV
+    </a>
+  </footer>
+
+
+  <div id="live-region" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
