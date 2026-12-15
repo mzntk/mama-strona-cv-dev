@@ -48,23 +48,28 @@ Obecnie: `https://mzntk.github.io/mama-strona-cv-dev/`
 
 Przy przejściu na własną domenę: znajdź i zamień ten adres na `https://[DOMENA]/` we wszystkich plikach i dodaj plik `CNAME` z nazwą domeny. Strona 404 sama wykrywa, czy działa pod github.io, czy pod własną domeną.
 
+## Kierunek wizualny
+
+- **Typografia:** Poltawski Nowy (cyfrowa wersja Antykwy Półtawskiego, kroju projektowanego z myślą o polszczyźnie) w nagłówkach + Schibsted Grotesk w tekście.
+- **Kolor:** papier podbarwiony szałwią, zielona czerń jak farba drukarska, szałwia jako płaska płaszczyzna (oś kariery), róż tylko na przyciskach i stanie aktywnym.
+- **Element charakterystyczny:** oś kariery 2007–2026 zbudowana z prawdziwych dat.
+- **Celowo pominięte** (typowe znaczniki stron generowanych przez AI): wersalikowe etykiety nad nagłówkami, separatory „·”, strzałki „→” w linkach, numeracja 01/02/03, karty z cieniem, plamy i gradienty w tle, animacja „fade-up” przy każdej sekcji.
+
 ## Kolory i kontrast (WCAG 2.2 AA, sprawdzone)
 
 | Para | Light | Dark |
 |---|---|---|
-| tekst / tło | 14.1 | 15.0 |
-| tekst pomocniczy / tło | 6.4 | 8.3 |
-| szałwia / tło | 6.1 | 8.9 |
-| róż (akcent) / tło | 5.5 | 7.9 |
-| tekst na przycisku z akcentem | 5.8 | 7.9 |
+| tekst / tło | 14.8 | 15.2 |
+| tekst pomocniczy / tło | 6.9 | 8.8 |
+| szałwia / tło | 6.7 | 9.3 |
+| róż (akcent) / tło | 5.5 | 8.0 |
+| tekst na przycisku z akcentem | 5.9 | 8.0 |
+| tekst na płaszczyźnie szałwii | 7.3 | 10.1 |
 
-Zasady:
-- `--border` służy tylko do dekoracji.
-- Obrysy kontrolek mają `--ui-line` (≥5:1).
-- Róż nie jest używany jako tekst na tle `--brand-soft` (w light mode 4.46).
+`--border` służy tylko do dekoracji; obrysy kontrolek mają `--ui-line`.
 
 ## Animacje
 
-- Ustawienie systemu „ogranicz ruch” albo przycisk „Wyłącz animacje” w stopce wyłącza cały ruch.
-- Efekty kursora działają tylko przy myszy.
+- Ruch jest tylko w jednym momencie przy ładowaniu (wejście imienia, odsłonięcie portretu) i przy rysowaniu osi kariery. Poza tym reagują jedynie elementy, z których korzysta użytkownik.
+- Ustawienie systemu „ogranicz ruch” albo przycisk „Bez animacji” w stopce wyłącza cały ruch.
 - Bez JS treść jest w pełni widoczna, a nawigacja działa.

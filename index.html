@@ -7,8 +7,8 @@
   <meta name="description" content="Wszechstronna specjalistka z doświadczeniem od 2007 r.: szkolenia, zarządzanie produktem, obsługa klienta B2B i własna działalność. Zobacz CV.">
   <link rel="canonical" href="https://mzntk.github.io/mama-strona-cv-dev/">
 
-  <meta name="theme-color" content="#faf6ee" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#17130e" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f3f8f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1913" media="(prefers-color-scheme: dark)">
   <meta name="color-scheme" content="light dark">
 
   <!-- Motyw i animacje ustawione przed renderem (bez migania) -->
@@ -22,7 +22,7 @@
       d.style.colorScheme = t;
       d.setAttribute('data-motion', (m === 'off' || mm('(prefers-reduced-motion: reduce)')) ? 'reduce' : 'full');
       d.className += ' js';
-      var c = t === 'dark' ? '#17130e' : '#faf6ee';
+      var c = t === 'dark' ? '#0f1913' : '#f3f8f4';
       var metas = document.querySelectorAll('meta[name="theme-color"]');
       for (var i = 0; i < metas.length; i++) { metas[i].setAttribute('content', c); metas[i].removeAttribute('media'); }
       window.addEventListener('pagereveal', function (e) {
@@ -31,13 +31,13 @@
     })();
   </script>
 
-  <!-- Fonty -->
+  <!-- Fonty: Poltawski Nowy (nagłówki) + Schibsted Grotesk (tekst) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..700,0..100&amp;family=DM+Sans:opsz,wght@9..40,300..700&amp;display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..700,0..100&amp;family=DM+Sans:opsz,wght@9..40,300..700&amp;display=swap">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poltawski+Nowy:wght@400..700&amp;family=Schibsted+Grotesk:wght@400..700&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poltawski+Nowy:wght@400..700&amp;family=Schibsted+Grotesk:wght@400..700&amp;display=swap">
 
-  <link rel="preload" as="image" href="assets/img/portret-800.avif" type="image/avif" imagesrcset="assets/img/portret-480.avif 480w, assets/img/portret-800.avif 800w" imagesizes="(min-width: 64em) 40vw, (min-width: 48em) 45vw, 100vw" fetchpriority="high">
+  <link rel="preload" as="image" type="image/avif" imagesrcset="assets/img/portret-480.avif 480w, assets/img/portret-800.avif 800w" imagesizes="(min-width: 64em) 34vw, (min-width: 48em) 40vw, 100vw" fetchpriority="high">
 
   <link rel="stylesheet" href="assets/css/tokens.css">
   <link rel="stylesheet" href="assets/css/main.css">
@@ -116,10 +116,7 @@
 
   <header class="site-header">
     <div class="container header__inner">
-      <a class="logo" href="./" aria-label="Karina Zontek – strona główna">
-        <span class="logo__mark" aria-hidden="true">KZ</span>
-        <span class="logo__text">Karina Zontek</span>
-      </a>
+      <a class="wordmark" href="./" aria-label="Karina Zontek – strona główna">Karina Zontek</a>
 
       <nav class="site-nav" id="menu" aria-label="Główna nawigacja">
         <ul class="nav__list" role="list">
@@ -131,26 +128,23 @@
         <div class="nav__extra">
           <div class="nav__theme">
             <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Włącz ciemny motyw">
-              <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>
-              <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+              <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>
+              <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
             </button>
             <span data-theme-label aria-hidden="true">Ciemny motyw</span>
           </div>
-          <a class="btn btn--accent" href="assets/cv/Karina-Zontek-CV.pdf" download>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4.5 20.5h15"/></svg>
-            Pobierz CV (PDF)
-          </a>
+          <a class="btn btn--accent" href="assets/cv/Karina-Zontek-CV.pdf" download>Pobierz CV (PDF)</a>
         </div>
       </nav>
 
       <div class="header__actions">
         <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Włącz ciemny motyw">
-          <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>
-          <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+          <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>
+          <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
         </button>
         <a class="btn btn--accent btn--sm header__cv" href="assets/cv/Karina-Zontek-CV.pdf" download>Pobierz CV</a>
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="menu" aria-label="Otwórz menu">
-          <span class="menu-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="menu-toggle__bars" aria-hidden="true"><span></span><span></span></span>
         </button>
       </div>
     </div>
@@ -159,218 +153,219 @@
   <main id="tresc">
     <!-- ============ HERO ============ -->
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero__blobs" aria-hidden="true">
-        <span class="blob blob--1"></span>
-        <span class="blob blob--2"></span>
-        <span class="blob blob--3"></span>
-      </div>
-
       <div class="container hero__grid">
-        <div class="hero__intro">
-          <p class="eyebrow">Curriculum vitae</p>
-          <h1 id="hero-title" class="hero__title">
-            <span class="hero__name" data-name-axes><span>Karina</span> <span>Zontek</span></span>
-            <span class="hero__headline">Od 2007 roku łączę szkolenia, pracę z klientem i rozwój produktu.</span>
-          </h1>
-          <ul class="roles" data-roles role="list" aria-label="Role zawodowe">
-            <li>Szkoleniowiec</li>
-            <li>Edukator</li>
-            <li>Product Manager</li>
-            <li>Opiekun klienta B2B</li>
-            <li>Kosmetolog</li>
-          </ul>
-          <p class="hero__lede">Prowadzę szkolenia, wdrażam produkty na rynek, buduję długofalowe relacje z&nbsp;klientami biznesowymi i&nbsp;prowadzę własną działalność. Stale rozwijam się w&nbsp;nowych kierunkach.</p>
-        </div>
+        <h1 id="hero-title" class="hero__title">
+          <span class="hero__name"><span class="line"><span>Karina</span></span> <span class="line"><span>Zontek</span></span></span>
+          <span class="hero__headline">Od 2007 roku łączę szkolenia, pracę z&nbsp;klientem i&nbsp;rozwój produktu.</span>
+        </h1>
 
         <div class="hero__media">
           <div class="portrait">
             <picture>
-              <source type="image/avif" srcset="assets/img/portret-480.avif 480w, assets/img/portret-800.avif 800w" sizes="(min-width: 64em) 40vw, (min-width: 48em) 45vw, 100vw">
-              <source type="image/webp" srcset="assets/img/portret-480.webp 480w, assets/img/portret-800.webp 800w" sizes="(min-width: 64em) 40vw, (min-width: 48em) 45vw, 100vw">
-              <img src="assets/img/portret.jpg" srcset="assets/img/portret-480.jpg 480w, assets/img/portret.jpg 800w" sizes="(min-width: 64em) 40vw, (min-width: 48em) 45vw, 100vw" width="800" height="1000" alt="Portret Kariny Zontek" fetchpriority="high" decoding="async">
+              <source type="image/avif" srcset="assets/img/portret-480.avif 480w, assets/img/portret-800.avif 800w" sizes="(min-width: 64em) 34vw, (min-width: 48em) 40vw, 100vw">
+              <source type="image/webp" srcset="assets/img/portret-480.webp 480w, assets/img/portret-800.webp 800w" sizes="(min-width: 64em) 34vw, (min-width: 48em) 40vw, 100vw">
+              <img src="assets/img/portret.jpg" srcset="assets/img/portret-480.jpg 480w, assets/img/portret.jpg 800w" sizes="(min-width: 64em) 34vw, (min-width: 48em) 40vw, 100vw" width="800" height="1000" alt="Portret Kariny Zontek" fetchpriority="high" decoding="async">
             </picture>
           </div>
-          <svg class="botanic" viewBox="0 0 200 260" aria-hidden="true" focusable="false">
-            <path pathLength="1" d="M40 250 C 60 200, 70 150, 112 96 S 160 30, 176 12"/>
-            <path pathLength="1" d="M72 182 C 46 170, 30 150, 26 126 C 52 132, 68 152, 72 182 Z"/>
-            <path pathLength="1" d="M96 128 C 120 124, 140 108, 148 86 C 124 88, 104 104, 96 128 Z"/>
-            <path class="botanic__detail" pathLength="1" d="M126 72 C 108 60, 100 42, 102 22 C 120 34, 128 52, 126 72 Z"/>
-            <path class="botanic__detail" pathLength="1" d="M58 214 C 80 214, 98 202, 108 184 C 86 182, 68 194, 58 214 Z"/>
-          </svg>
         </div>
 
-        <div class="hero__cta btn-row">
-          <a class="btn btn--accent" href="assets/cv/Karina-Zontek-CV.pdf" download data-magnetic>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4.5 20.5h15"/></svg>
-            Pobierz CV (PDF)
-          </a>
-          <a class="btn btn--ghost" href="kontakt.html" data-magnetic>Kontakt</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ LICZNIKI ============ -->
-    <section class="stats" aria-labelledby="stats-title">
-      <div class="container">
-        <h2 id="stats-title" class="sr-only">W liczbach</h2>
-        <ul class="stats__grid" role="list">
-          <li class="stat reveal">
-            <p class="stat__value"><span class="sr-only">od 2007</span><span aria-hidden="true"><span class="stat__prefix">od</span><span data-count="2007">2007</span></span></p>
-            <p class="stat__label">aktywna zawodowo</p>
-          </li>
-          <li class="stat reveal">
-            <p class="stat__value"><span class="sr-only">ponad 15</span><span aria-hidden="true"><span data-count="15">15</span>+</span></p>
-            <p class="stat__label">lat prowadzenia szkoleń</p>
-          </li>
-          <li class="stat reveal">
-            <p class="stat__value"><span class="sr-only">6</span><span aria-hidden="true" data-count="6">6</span></p>
-            <p class="stat__label">firm i marek w doświadczeniu</p>
-          </li>
-          <li class="stat reveal">
-            <p class="stat__value"><span class="sr-only">3</span><span aria-hidden="true" data-count="3">3</span></p>
-            <p class="stat__label">języki</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ WSTĘGA KOMPETENCJI ============ -->
-    <section class="marquee" aria-labelledby="skills-title">
-      <h2 id="skills-title" class="sr-only">Kompetencje</h2>
-      <div class="marquee__track">
-        <ul class="marquee__list" role="list">
-          <li>Prowadzenie szkoleń</li>
-          <li>Wystąpienia publiczne</li>
-          <li>Product management</li>
-          <li>Obsługa klienta B2B i B2C</li>
-          <li>Oferty handlowe</li>
-          <li>Analiza trendów rynkowych</li>
-          <li>Content i social media</li>
-          <li>E-mail marketing</li>
-          <li>Organizacja wydarzeń</li>
-          <li>Bazy danych i raportowanie</li>
-          <li>Narzędzia AI</li>
-          <li>Doradztwo dermokosmetyczne</li>
-        </ul>
-        <ul class="marquee__list" aria-hidden="true">
-          <li>Prowadzenie szkoleń</li>
-          <li>Wystąpienia publiczne</li>
-          <li>Product management</li>
-          <li>Obsługa klienta B2B i B2C</li>
-          <li>Oferty handlowe</li>
-          <li>Analiza trendów rynkowych</li>
-          <li>Content i social media</li>
-          <li>E-mail marketing</li>
-          <li>Organizacja wydarzeń</li>
-          <li>Bazy danych i raportowanie</li>
-          <li>Narzędzia AI</li>
-          <li>Doradztwo dermokosmetyczne</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ W SKRÓCIE + WARTOŚCI ============ -->
-    <section class="section" aria-labelledby="values-title">
-      <div class="container">
-        <p class="eyebrow">W skrócie</p>
-        <h2 id="values-title" class="sr-only">Jak pracuję</h2>
-        <p class="read-text" data-read>
-          Od 2007 roku przekładam
-          <span class="marker">specjalistyczną wiedzę<svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path pathLength="1" d="M2 8 C 40 3, 90 2, 130 5 S 185 9, 198 4"/></svg></span>
-          na język zrozumiały dla klientów, zespołów i&nbsp;partnerów biznesowych.
-        </p>
-
-        <ul class="values" role="list">
-          <li class="value-card reveal">
-            <div class="value-card__inner">
-              <span class="value-card__num" aria-hidden="true">01</span>
-              <h3>Bez dróg na skróty</h3>
-              <p>Rzetelne efekty wymagają czasu, wiedzy i&nbsp;cierpliwości.</p>
-            </div>
-          </li>
-          <li class="value-card reveal">
-            <div class="value-card__inner">
-              <span class="value-card__num" aria-hidden="true">02</span>
-              <h3>Patrzę na całość</h3>
-              <p>Zanim coś zaproponuję, chcę zrozumieć potrzeby, kontekst i&nbsp;możliwości.</p>
-            </div>
-          </li>
-          <li class="value-card reveal">
-            <div class="value-card__inner">
-              <span class="value-card__num" aria-hidden="true">03</span>
-              <h3>Ciągle się uczę</h3>
-              <p>Od kosmetologii przez naturoterapię po narzędzia AI.</p>
-            </div>
-          </li>
-        </ul>
-
-        <p class="section__more">
-          <a class="link-arrow" href="o-mnie.html">
-            <span class="link-arrow__text">Więcej o mnie</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
-          </a>
-        </p>
-      </div>
-    </section>
-
-    <!-- ============ CTA ============ -->
-    <section class="section section--tint" aria-labelledby="cta-title">
-      <div class="container">
-        <div class="cta-band reveal">
-          <h2 id="cta-title">Porozmawiajmy</h2>
-          <p>Pełny przebieg mojej pracy znajdziesz w&nbsp;CV i&nbsp;na stronie Doświadczenie. Chętnie odpowiem na pytania.</p>
+        <div class="hero__body">
+          <p class="hero__lede">Szkoleniowiec, edukator, product manager i&nbsp;opiekun klientów biznesowych. Prowadzę też własną działalność jako kosmetolog i&nbsp;naturoterapeuta. Stale uczę się nowych rzeczy.</p>
           <div class="btn-row">
-            <a class="btn btn--accent" href="kontakt.html" data-magnetic>Kontakt</a>
-            <a class="btn btn--ghost" href="doswiadczenie.html">Doświadczenie zawodowe</a>
+            <a class="btn btn--accent" href="assets/cv/Karina-Zontek-CV.pdf" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4.5 20.5h15"/></svg>
+              Pobierz CV (PDF)
+            </a>
+            <a class="btn btn--line" href="#kontakt">Kontakt</a>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRZEBIEG PRACY — oś 2007–2026 ============ -->
+    <section class="section section--plane" aria-labelledby="career-title">
+      <div class="container">
+        <div class="career__head">
+          <h2 id="career-title" class="section-title">Przebieg pracy 2007–2026</h2>
+          <p class="section-intro">Od doradztwa w&nbsp;punktach sprzedaży, przez dziesięć lat szkoleń i&nbsp;obsługi klientów biznesowych, po zarządzanie produktem i&nbsp;własną działalność. Od 2024 roku łączę kilka ról jednocześnie.</p>
+        </div>
+
+        <ol class="career" role="list" data-career>
+          <li class="career__row">
+            <p class="career__role">Dermokonsultantka <span class="career__when">03.2007–09.2009</span></p>
+            <div class="career__track" aria-hidden="true">
+              <span class="career__bar" style="--s: 2; --e: 21"></span>
+              <span class="career__bar" style="--s: 21.3; --e: 33"></span>
+            </div>
+          </li>
+          <li class="career__row">
+            <p class="career__role">Opiekun klienta i&nbsp;szkoleniowiec regionalny <span class="career__when">01.2010–01.2020</span></p>
+            <div class="career__track" aria-hidden="true"><span class="career__bar" style="--s: 36; --e: 157"></span></div>
+          </li>
+          <li class="career__row">
+            <p class="career__role">Product manager i&nbsp;szkoleniowiec <span class="career__when">01.2020–04.2024</span></p>
+            <div class="career__track" aria-hidden="true"><span class="career__bar" style="--s: 156; --e: 208"></span></div>
+          </li>
+          <li class="career__row">
+            <p class="career__role">Własna działalność: kosmetolog i&nbsp;naturoterapeuta <span class="career__when">od 05.2024</span></p>
+            <div class="career__track" aria-hidden="true"><span class="career__bar career__bar--open" style="--s: 208; --e: 240"></span></div>
+          </li>
+          <li class="career__row">
+            <p class="career__role">Opiekun klienta i&nbsp;szkoleniowiec regionalny, współpraca <span class="career__when">od 05.2024</span></p>
+            <div class="career__track" aria-hidden="true"><span class="career__bar career__bar--open" style="--s: 208; --e: 240"></span></div>
+          </li>
+          <li class="career__row">
+            <p class="career__role">Edukatorka i&nbsp;szkoleniowiec, współpraca projektowa <span class="career__when">od 08.2026</span></p>
+            <div class="career__track" aria-hidden="true"><span class="career__bar career__bar--open" style="--s: 235; --e: 240"></span></div>
+          </li>
+        </ol>
+        <div class="career__axis" aria-hidden="true">
+          <span style="--s: 0">2007</span>
+          <span class="minor" style="--s: 36">2010</span>
+          <span class="minor" style="--s: 96">2015</span>
+          <span style="--s: 156">2020</span>
+          <span class="minor" style="--s: 204">2024</span>
+          <span style="--s: 240">2026</span>
+        </div>
+
+        <dl class="facts">
+          <div><dt>od 2007</dt><dd>aktywna zawodowo</dd></div>
+          <div><dt>15+</dt><dd>lat prowadzenia szkoleń</dd></div>
+          <div><dt>6</dt><dd>firm i&nbsp;marek</dd></div>
+          <div><dt>3</dt><dd>języki: polski, angielski B1, niemiecki A1/A2</dd></div>
+        </dl>
+
+        <p class="career-more"><a class="text-link" href="doswiadczenie.html">Pełny opis doświadczenia</a></p>
+      </div>
+    </section>
+
+    <!-- ============ KOMPETENCJE ============ -->
+    <section class="section" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 id="skills-title" class="section-title">Zakres kompetencji</h2>
+        <p class="section-intro">Doświadczenie, które przydaje się w&nbsp;szkoleniach, sprzedaży, marketingu i&nbsp;administracji.</p>
+        <div class="skills">
+          <div class="skills__group">
+            <h3>Szkolenia i&nbsp;komunikacja</h3>
+            <ul role="list">
+              <li>Prowadzenie szkoleń i&nbsp;prezentacji</li>
+              <li>Wystąpienia publiczne</li>
+              <li>Przekładanie wiedzy eksperckiej na prosty język korzyści</li>
+              <li>Doradztwo dermokosmetyczne</li>
+            </ul>
+          </div>
+          <div class="skills__group">
+            <h3>Produkt i&nbsp;marketing</h3>
+            <ul role="list">
+              <li>Wdrażanie produktów na rynek</li>
+              <li>Analiza trendów rynkowych i&nbsp;konkurencji</li>
+              <li>Content i&nbsp;social media</li>
+              <li>E-mail marketing</li>
+            </ul>
+          </div>
+          <div class="skills__group">
+            <h3>Klient i&nbsp;sprzedaż</h3>
+            <ul role="list">
+              <li>Obsługa klienta B2B i&nbsp;B2C</li>
+              <li>Przygotowywanie ofert handlowych</li>
+              <li>Budowanie długofalowych relacji</li>
+              <li>Negocjacje z&nbsp;dostawcami</li>
+            </ul>
+          </div>
+          <div class="skills__group">
+            <h3>Organizacja</h3>
+            <ul role="list">
+              <li>Organizacja wydarzeń</li>
+              <li>Bazy danych klientów i&nbsp;raportowanie</li>
+              <li>Obsługa sklepu internetowego</li>
+              <li>Dokumentacja zgodna z&nbsp;RODO</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JAK PRACUJĘ ============ -->
+    <section class="section section--tint" aria-labelledby="approach-title">
+      <div class="container approach">
+        <div>
+          <h2 id="approach-title" class="section-title">Jak pracuję</h2>
+          <p class="approach__lead">Przekładam specjalistyczną wiedzę na język zrozumiały dla klientów, zespołów i&nbsp;partnerów biznesowych.</p>
+          <p class="approach__more"><a class="text-link" href="o-mnie.html">Więcej o mnie</a></p>
+        </div>
+        <dl class="values">
+          <div>
+            <dt>Bez dróg na skróty</dt>
+            <dd>Rzetelne efekty wymagają czasu, wiedzy i&nbsp;cierpliwości.</dd>
+          </div>
+          <div>
+            <dt>Patrzę na całość</dt>
+            <dd>Zanim coś zaproponuję, chcę zrozumieć potrzeby, kontekst i&nbsp;możliwości.</dd>
+          </div>
+          <div>
+            <dt>Ciągle się uczę</dt>
+            <dd>Od kosmetologii przez naturoterapię po narzędzia AI.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ KONTAKT ============ -->
+    <section class="section" id="kontakt" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title" class="section-title">Kontakt</h2>
+        <div class="reach">
+          <div class="reach__item">
+            <span class="reach__label">Telefon</span>
+            <a class="reach__value" href="tel:+48606615472">606 615 472</a>
+            <div class="reach__actions">
+              <button class="btn btn--line btn--sm copy-btn" type="button" data-copy="606 615 472" hidden>
+                <span class="copy-btn__label">Skopiuj numer</span>
+                <span class="copy-btn__done" aria-hidden="true">Skopiowano</span>
+              </button>
+            </div>
+          </div>
+          <div class="reach__item">
+            <span class="reach__label">E-mail</span>
+            <a class="reach__value reach__value--mail" href="mailto:karina.zontek27@gmail.com">karina.zontek27<wbr>@gmail.com</a>
+            <div class="reach__actions">
+              <button class="btn btn--line btn--sm copy-btn" type="button" data-copy="karina.zontek27@gmail.com" hidden>
+                <span class="copy-btn__label">Skopiuj adres</span>
+                <span class="copy-btn__done" aria-hidden="true">Skopiowano</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="reach__more">
+          <a class="text-link" href="https://www.linkedin.com/in/karina-zontek/" rel="noopener" target="_blank">LinkedIn<span class="sr-only"> (otwiera się w nowej karcie)</span></a>
+          <a class="text-link" href="https://instagram.com/karina_zontek_naturalnie" rel="noopener" target="_blank">Instagram<span class="sr-only"> (otwiera się w nowej karcie)</span></a>
+          <a class="text-link" href="assets/cv/Karina-Zontek-CV.pdf" download>CV w PDF</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer__grid">
-        <div class="footer__brand">
-          <a class="logo" href="./" aria-label="Karina Zontek – strona główna">
-            <span class="logo__mark" aria-hidden="true">KZ</span>
-            <span class="logo__text">Karina Zontek</span>
-          </a>
-          <p>Szkolenia, praca z klientem, zarządzanie produktem i własna działalność — od 2007 roku.</p>
-        </div>
-        <nav aria-label="Nawigacja w stopce">
-          <p class="footer__title">Strony</p>
-          <ul class="footer__list" role="list">
-            <li><a href="./"><span>Start</span></a></li>
-            <li><a href="o-mnie.html"><span>O mnie</span></a></li>
-            <li><a href="doswiadczenie.html"><span>Doświadczenie</span></a></li>
-            <li><a href="kontakt.html"><span>Kontakt</span></a></li>
-          </ul>
-        </nav>
-        <div>
-          <p class="footer__title">Kontakt</p>
-          <ul class="footer__list" role="list">
-            <li><a href="tel:+48606615472"><span>606 615 472</span></a></li>
-            <li><a href="mailto:karina.zontek27@gmail.com"><span>karina.zontek27@gmail.com</span></a></li>
-            <li><a href="https://www.linkedin.com/in/karina-zontek/" rel="noopener" target="_blank"><span>LinkedIn</span><span class="sr-only"> (otwiera się w nowej karcie)</span></a></li>
-            <li><a href="https://instagram.com/karina_zontek_naturalnie" rel="noopener" target="_blank"><span>Instagram</span><span class="sr-only"> (otwiera się w nowej karcie)</span></a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer__bottom">
-        <p>© <span data-year>2026</span> Karina Zontek</p>
-        <button class="motion-toggle" type="button" data-motion-toggle aria-pressed="false">
-          <span class="motion-toggle__dot" aria-hidden="true"></span>
-          <span data-motion-label>Wyłącz animacje</span>
-        </button>
-      </div>
+    <div class="container footer__inner">
+      <p>© <span data-year>2026</span> Karina Zontek</p>
+      <nav aria-label="Nawigacja w stopce">
+        <ul class="footer__links" role="list">
+          <li><a href="./">Start</a></li>
+          <li><a href="o-mnie.html">O mnie</a></li>
+          <li><a href="doswiadczenie.html">Doświadczenie</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+      <button class="motion-toggle" type="button" data-motion-toggle aria-pressed="false">
+        <span class="motion-toggle__box" aria-hidden="true"></span>
+        <span data-motion-label>Bez animacji</span>
+      </button>
     </div>
     <a class="btn btn--accent fab-cv" href="assets/cv/Karina-Zontek-CV.pdf" download>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4.5 20.5h15"/></svg>
-      Pobierz CV
+      Pobierz CV (PDF)
     </a>
   </footer>
-
 
   <div id="live-region" class="sr-only" aria-live="polite" aria-atomic="true"></div>
 </body>
