@@ -16,6 +16,7 @@ html {
   -moz-osx-font-smoothing: grayscale;
 }
 body {
+  min-height: 100vh;
   min-height: 100svh;
   background: var(--bg);
   color: var(--text);
@@ -93,7 +94,7 @@ p { text-wrap: pretty; }
   text-decoration: underline;
   text-decoration-thickness: 1.5px;
   text-underline-offset: 0.25em;
-  text-decoration-color: color-mix(in oklch, currentColor 45%, transparent);
+  text-decoration-color: currentColor;
   transition: text-decoration-color var(--dur-fast) ease;
 }
 .text-link:hover { text-decoration-color: currentColor; }
@@ -119,7 +120,7 @@ p { text-wrap: pretty; }
 }
 .btn svg { width: 1.1em; height: 1.1em; flex: none; }
 .btn--accent { background: var(--accent); color: var(--on-accent); }
-.btn--accent:hover { background: color-mix(in oklch, var(--accent) 86%, var(--text)); }
+.btn--accent:hover { background: var(--accent-hover); }
 .btn--line { border-color: var(--ui-line); color: var(--text); }
 .btn--line:hover { border-color: var(--text); background: var(--surface); }
 .btn--sm { min-height: 44px; padding: 8px 16px; font-size: 0.9375rem; }
@@ -143,8 +144,8 @@ p { text-wrap: pretty; }
 /* tło na pseudo-elemencie — backdrop-filter na nagłówku zamknąłby menu w jego obrysie */
 .site-header::before {
   content: "";
-  position: absolute; inset: 0; z-index: -1;
-  background: color-mix(in oklch, var(--bg) 90%, transparent);
+  position: absolute; top: 0; right: 0; bottom: 0; left: 0; z-index: -1;
+  background: var(--header-bg);
   -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid transparent;
@@ -237,7 +238,7 @@ html:not(.js) .header__inner { flex-wrap: wrap; padding-block: var(--sp-2); }
 @media (max-width: 63.99em) {
   .js .menu-toggle { display: inline-grid; }
   .js .site-nav {
-    position: fixed; inset: 0; z-index: 1;
+    position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 1;
     display: flex; flex-direction: column; justify-content: flex-end;
     gap: var(--sp-5);
     padding: calc(var(--header-h) + var(--sp-4) + env(safe-area-inset-top)) var(--gutter) calc(var(--sp-5) + env(safe-area-inset-bottom));
@@ -277,7 +278,7 @@ html.menu-open { overflow: hidden; }
   right: var(--gutter);
   bottom: max(var(--sp-3), env(safe-area-inset-bottom));
   z-index: 90;
-  box-shadow: 0 6px 20px oklch(0.25 0.03 165 / 0.18);
+  box-shadow: var(--fab-shadow);
 }
 .menu-open .fab-cv { visibility: hidden; }
 @media (min-width: 30em) { .fab-cv { display: none; } }
@@ -303,7 +304,7 @@ html.menu-open { overflow: hidden; }
   line-height: 0.92;
   letter-spacing: -0.035em;
 }
-.hero__name .line { display: block; overflow: clip; padding-bottom: 0.06em; }
+.hero__name .line { display: block; overflow: hidden; padding-bottom: 0.06em; }
 .hero__name .line > span { display: block; }
 .hero__headline {
   display: block;
@@ -370,7 +371,7 @@ html.menu-open { overflow: hidden; }
 .career__track {
   position: relative;
   height: 12px;
-  background: color-mix(in oklch, var(--on-plane) 14%, transparent);
+  background: var(--plane-track);
   border-radius: 2px;
 }
 .career__bar {
@@ -411,7 +412,7 @@ html.menu-open { overflow: hidden; }
   gap: var(--sp-4) var(--sp-4);
   margin-top: var(--sp-6);
   padding-top: var(--sp-5);
-  border-top: 1px solid color-mix(in oklch, var(--on-plane) 30%, transparent);
+  border-top: 1px solid var(--plane-rule);
 }
 .facts dt { font-family: var(--font-display); font-size: var(--fs-2xl); line-height: 1.1; font-variant-numeric: lining-nums; }
 .facts dd { margin-top: var(--sp-1); color: var(--on-plane-muted); font-size: var(--fs-sm); line-height: 1.45; }
@@ -492,7 +493,7 @@ html.menu-open { overflow: hidden; }
 
 .copy-btn { position: relative; }
 .copy-btn__done {
-  position: absolute; inset: 0;
+  position: absolute; top: 0; right: 0; bottom: 0; left: 0;
   display: grid; place-items: center;
   opacity: 0;
   pointer-events: none;
@@ -533,7 +534,7 @@ html.menu-open { overflow: hidden; }
 /* =========================================================================
    404
    ========================================================================= */
-.error-page { min-height: calc(100svh - var(--header-h) - 160px); display: grid; align-items: center; }
+.error-page { min-height: calc(100vh - var(--header-h) - 160px); min-height: calc(100svh - var(--header-h) - 160px); display: grid; align-items: center; }
 .error-page__code { font-family: var(--font-display); font-size: clamp(5rem, 22vw, 12rem); line-height: 0.9; color: var(--brand); letter-spacing: -0.04em; }
 .error-page .section-title { margin-top: var(--sp-4); }
 .error-page .btn-row { margin-top: var(--sp-5); }
@@ -545,23 +546,22 @@ html.menu-open { overflow: hidden; }
   @view-transition { navigation: auto; }
   ::view-transition-group(*) { animation-duration: var(--dur-base); animation-timing-function: var(--ease-out); }
 
-  :root:not([data-motion="reduce"]) {
-    /* Hero: jeden zaplanowany moment przy ładowaniu */
-    & .hero__name .line > span { animation: rise var(--dur-slow) var(--ease-out) both; }
-    & .hero__name .line:nth-child(2) > span { animation-delay: 70ms; }
-    & .hero__headline, & .hero__body { animation: fade var(--dur-slow) var(--ease-out) 180ms both; }
-    & .portrait picture { animation: unveil var(--dur-slow) var(--ease-out) 100ms both; }
+  /* Hero: jeden zaplanowany moment przy ładowaniu */
+  :root:not([data-motion="reduce"]) .hero__name .line > span { animation: rise var(--dur-slow) var(--ease-out) both; }
+  :root:not([data-motion="reduce"]) .hero__name .line:nth-child(2) > span { animation-delay: 70ms; }
+  :root:not([data-motion="reduce"]) .hero__headline,
+  :root:not([data-motion="reduce"]) .hero__body { animation: fade var(--dur-slow) var(--ease-out) 180ms both; }
+  :root:not([data-motion="reduce"]) .portrait picture { animation: unveil var(--dur-slow) var(--ease-out) 100ms both; }
 
-    /* Oś kariery: paski rosną od lewej, po kolei, gdy oś wejdzie w kadr (JS dodaje .is-armed / .is-in) */
-    & .career.is-armed .career__bar { transform: scaleX(0); }
-    & .career.is-armed.is-in .career__bar {
-      transform: none;
-      transition: transform 420ms var(--ease-out);
-      transition-delay: calc(var(--i, 0) * 90ms);
-    }
-
-    & .btn:active { transform: scale(0.98); }
+  /* Oś kariery: paski rosną od lewej po kolei (JS dodaje .is-armed / .is-in) */
+  :root:not([data-motion="reduce"]) .career.is-armed .career__bar { transform: scaleX(0); }
+  :root:not([data-motion="reduce"]) .career.is-armed.is-in .career__bar {
+    transform: none;
+    transition: transform 420ms var(--ease-out);
+    transition-delay: calc(var(--i, 0) * 90ms);
   }
+
+  :root:not([data-motion="reduce"]) .btn:active { transform: scale(0.98); }
 }
 
 /* Zmiana motywu — koło rozlewa się z przycisku (JS) */
