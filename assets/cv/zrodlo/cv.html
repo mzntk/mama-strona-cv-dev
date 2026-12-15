@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Karina Zontek – CV</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poltawski+Nowy:wght@400..700&family=Schibsted+Grotesk:wght@400..700&display=block">
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --paper: #fcfefc;
+    --bg: #f3f8f4;
+    --line: #c8d5ca;
+    --text: #13261e;
+    --muted: #4a5a50;
+    --brand: #376040;
+    --plane: #335a3e;
+    --on-plane: #f3f8f4;
+    --on-plane-muted: #d0e7d4;
+    --plane-track: #4e7057;
+    --plane-rule: #6d8975;
+    --accent: #a0446d;
+    --rose-soft: #e893b5;
+    --rose-tint: #f7e6ee;
+    --display: "Poltawski Nowy", Georgia, serif;
+    --body: "Schibsted Grotesk", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #888; }
+  body { font-family: var(--body); color: var(--text); font-size: 8.6pt; line-height: 1.42; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page {
+    width: 210mm; height: 297mm;
+    display: grid; grid-template-columns: 64mm 1fr;
+    background: var(--paper);
+    overflow: hidden;
+    position: relative;
+    page-break-after: always;
+  }
+  .page:last-child { page-break-after: auto; }
+  @media screen { .page { margin: 10mm auto; box-shadow: 0 4px 24px rgba(0,0,0,.25); } }
+
+  /* ---------- Pasek boczny ---------- */
+  .side { background: var(--plane); color: var(--on-plane); padding: 0 8mm 10mm; display: flex; flex-direction: column; gap: 6.5mm; }
+  .side--p2 { padding-top: 14mm; }
+  .photo { margin: 0 -8mm; height: 80mm; overflow: hidden; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block; }
+  .side h2 { font-family: var(--display); font-weight: 500; font-size: 13pt; line-height: 1.15; padding-bottom: 2mm; margin-bottom: 2.5mm; background: linear-gradient(var(--rose-soft), var(--rose-soft)) 0 100% / 8mm 0.6mm no-repeat, linear-gradient(var(--plane-rule), var(--plane-rule)) 0 100% / 100% 0.3mm no-repeat; }
+  .side dl { display: grid; gap: 2.2mm; }
+  .side dt { color: var(--on-plane-muted); font-size: 7.4pt; }
+  .side dd { font-size: 8.8pt; font-weight: 500; overflow-wrap: anywhere; }
+  .side a { color: inherit; text-decoration: none; }
+  .side ul { list-style: none; display: grid; gap: 1.6mm; }
+  .side li { padding-left: 3.2mm; position: relative; }
+  .side li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 1.4mm; height: 1.4mm; border-radius: 50%; background: var(--rose-soft); }
+  .langs li { padding-left: 0; display: flex; justify-content: space-between; gap: 2mm; }
+  .langs li::before { content: none; }
+  .cefr { border: 0.3mm solid var(--on-plane-muted); border-radius: 1mm; padding: 0 1.6mm; font-size: 7.6pt; font-weight: 600; white-space: nowrap; }
+  .cefr--native { background: var(--on-plane); color: var(--plane); border-color: var(--on-plane); }
+  .qr { display: flex; gap: 3mm; align-items: center; }
+  .qr svg { width: 17mm; height: 17mm; flex: none; background: var(--on-plane); padding: 1.4mm; border-radius: 1mm; }
+  .qr svg path { fill: var(--plane); }
+  .qr p { font-size: 7.4pt; color: var(--on-plane-muted); line-height: 1.35; }
+  .side .note { color: var(--on-plane-muted); font-size: 7.6pt; margin-top: 1mm; }
+
+  /* ---------- Treść ---------- */
+  .main { padding: 13mm 12mm 10mm 10mm; display: flex; flex-direction: column; }
+  .name { font-family: var(--display); font-weight: 500; font-size: 40pt; line-height: 0.92; letter-spacing: -0.03em; }
+  .roles { margin-top: 3.4mm; display: flex; align-items: center; gap: 3mm; font-weight: 600; font-size: 9.4pt; }
+  .roles::before { content: ""; width: 8mm; height: 0.6mm; background: var(--accent); flex: none; }
+  .lead { margin-top: 4.5mm; font-family: var(--display); font-size: 12pt; line-height: 1.32; color: var(--brand); }
+  .profile { margin-top: 3mm; color: var(--muted); font-size: 8.8pt; }
+
+  h2.sec { font-family: var(--display); font-weight: 500; font-size: 15pt; line-height: 1.1; margin: 6.5mm 0 3mm; display: flex; align-items: baseline; gap: 3mm; }
+  h2.sec::after { content: ""; flex: 1; height: 0.6mm; background: linear-gradient(var(--accent), var(--accent)) 0 0 / 8mm 100% no-repeat, linear-gradient(var(--line), var(--line)) 0 50% / 100% 0.3mm no-repeat; transform: translateY(-1mm); }
+
+  /* oś kariery 2007–2026 (jak na stronie) */
+  .career { background: var(--plane); color: var(--on-plane); border-radius: 1.5mm; padding: 3.6mm 4mm 3mm; margin-top: 5mm; }
+  .career__title { font-family: var(--display); font-size: 10pt; margin-bottom: 2.4mm; }
+  .crow { display: grid; grid-template-columns: 41mm 1fr; align-items: center; gap: 3mm; margin-top: 1.5mm; }
+  .crow span { font-size: 7.2pt; line-height: 1.2; }
+  .track { position: relative; height: 2.2mm; background: var(--plane-track); border-radius: 0.4mm; }
+  .bar { position: absolute; top: 0; bottom: 0; left: calc(var(--s) / 240 * 100%); width: calc((var(--e) - var(--s)) / 240 * 100%); min-width: 0.8mm; background: var(--on-plane); border-radius: 0.4mm; }
+  .bar--now::after { content: ""; position: absolute; right: -0.4mm; top: -0.9mm; bottom: -0.9mm; width: 0.8mm; border-radius: 0.4mm; background: var(--rose-soft); }
+  .axis { position: relative; height: 3.4mm; margin: 1.6mm 0 0 44mm; font-size: 6.6pt; color: var(--on-plane-muted); }
+  .axis span { position: absolute; left: calc(var(--s) / 240 * 100%); transform: translateX(-50%); }
+  .axis span:first-child { transform: none; }
+  .axis span:last-child { left: auto; right: 0; transform: none; }
+
+  .job { margin-bottom: 3.6mm; break-inside: avoid; }
+  .job__head { display: grid; grid-template-columns: 1fr auto; gap: 3mm; align-items: baseline; }
+  .job__role { font-family: var(--display); font-weight: 600; font-size: 10.6pt; line-height: 1.2; }
+  .job__when { font-size: 7.8pt; color: var(--accent); white-space: nowrap; font-weight: 600; }
+  .job__org { font-weight: 600; font-size: 8.6pt; margin-top: 0.6mm; }
+  .job__org small { font-weight: 400; color: var(--muted); font-size: 7.8pt; }
+  .job ul { margin-top: 1.3mm; padding-left: 3.6mm; display: grid; gap: 0.7mm; }
+  .job li::marker { color: var(--accent); }
+  .job--short ul { list-style: none; padding-left: 0; }
+
+  .edu { display: grid; gap: 2.4mm; }
+  .edu__row { display: grid; grid-template-columns: 22mm 1fr; gap: 3mm; }
+  .edu__when { font-size: 7.8pt; color: var(--accent); font-weight: 600; padding-top: 0.3mm; }
+  .edu__what { font-weight: 600; }
+  .edu__where { color: var(--muted); }
+
+  .rodo { margin-top: auto; padding: 2.6mm 3mm; background: var(--rose-tint); border-radius: 1mm; font-size: 6.6pt; color: var(--muted); line-height: 1.4; }
+  .pagenum { position: absolute; right: 12mm; top: 7mm; font-size: 7pt; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<!-- ======================= STRONA 1 ======================= -->
+<section class="page">
+  <aside class="side">
+    <div class="photo"><img src="photo.jpg" alt="Karina Zontek"></div>
+
+    <div>
+      <h2>Kontakt</h2>
+      <dl>
+        <div><dt>Telefon</dt><dd><a href="tel:+48606615472">606 615 472</a></dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:karina.zontek@icloud.com">karina.zontek@icloud.com</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/karina-zontek/">linkedin.com/in/karina-zontek</a></dd></div>
+        <div><dt>Lokalizacja</dt><dd>Bielsko-Biała, woj. śląskie</dd></div>
+      </dl>
+    </div>
+
+    <div>
+      <h2>Języki</h2>
+      <ul class="langs">
+        <li>polski <span class="cefr cefr--native">ojczysty</span></li>
+        <li>angielski <span class="cefr">B1 branżowy</span></li>
+        <li>niemiecki <span class="cefr">A1/A2</span></li>
+      </ul>
+    </div>
+
+    <div>
+      <h2>Narzędzia</h2>
+      <ul>
+        <li>MS Office (Word, Excel), Canva</li>
+        <li>WF-Mag</li>
+        <li>Zoom, Teams, ClickMeeting</li>
+        <li>FreshMail (e-mail marketing)</li>
+        <li>Narzędzia AI (Google Gemini)</li>
+        <li>Prawo jazdy kat. B</li>
+      </ul>
+    </div>
+
+    <div class="qr" style="margin-top:auto">
+      __QR__
+      <p>Pełne CV online:<br><a href="https://mzntk.github.io/mama-strona-cv-dev/">mzntk.github.io/<br>mama-strona-cv-dev</a></p>
+    </div>
+  </aside>
+
+  <main class="main">
+    <h1 class="name">Karina<br>Zontek</h1>
+    <p class="roles">Szkoleniowiec / Edukator / Product manager / Opiekun klienta B2B</p>
+    <p class="lead">Od 2007 roku łączę szkolenia, pracę z&nbsp;klientem i&nbsp;rozwój produktu.</p>
+    <p class="profile">Przez dziesięć lat prowadziłam szkolenia i&nbsp;obsługę klientów biznesowych, a&nbsp;potem jako product manager koordynowałam wprowadzanie produktów na rynek. Od 2024 roku prowadzę własną działalność jako kosmetolog i&nbsp;naturoterapeuta i&nbsp;równolegle współpracuję z&nbsp;firmami jako szkoleniowiec. Przekładam specjalistyczną wiedzę na prosty język, samodzielnie organizuję pracę i&nbsp;stale się uczę.</p>
+
+    <div class="career" aria-label="Przebieg pracy 2007–2026">
+      <p class="career__title">Przebieg pracy 2007–2026</p>
+      <div class="crow"><span>Dermokonsultantka</span><div class="track"><i class="bar" style="--s:2;--e:21"></i><i class="bar" style="--s:21.4;--e:33"></i></div></div>
+      <div class="crow"><span>Opiekun klienta, szkoleniowiec regionalny</span><div class="track"><i class="bar" style="--s:36;--e:157"></i></div></div>
+      <div class="crow"><span>Product manager, szkoleniowiec</span><div class="track"><i class="bar" style="--s:156;--e:208"></i></div></div>
+      <div class="crow"><span>Własna działalność</span><div class="track"><i class="bar bar--now" style="--s:208;--e:240"></i></div></div>
+      <div class="crow"><span>Opiekun klienta, szkoleniowiec (współpraca)</span><div class="track"><i class="bar bar--now" style="--s:208;--e:240"></i></div></div>
+      <div class="crow"><span>Edukatorka, szkoleniowiec (współpraca)</span><div class="track"><i class="bar bar--now" style="--s:235;--e:240"></i></div></div>
+      <div class="axis"><span style="--s:0">2007</span><span style="--s:36">2010</span><span style="--s:96">2015</span><span style="--s:156">2020</span><span style="--s:240">2026</span></div>
+    </div>
+
+    <h2 class="sec">Doświadczenie</h2>
+
+    <article class="job">
+      <div class="job__head"><h3 class="job__role">Edukatorka / Szkoleniowiec</h3><span class="job__when">08.2026 – obecnie</span></div>
+      <p class="job__org">Farouk Polska <small>współpraca projektowa</small></p>
+      <ul>
+        <li>Prowadzenie specjalistycznych warsztatów, szkoleń produktowych i&nbsp;prezentacji dla gabinetów oraz klientów biznesowych.</li>
+        <li>Edukacja z&nbsp;holistycznej opieki okołomenopauzalnej i&nbsp;dedykowanych technik masażu.</li>
+        <li>Przekładanie wiedzy o&nbsp;produktach na zrozumiały język korzyści; bieżące wsparcie merytoryczne partnerów.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job__head"><h3 class="job__role">Właścicielka, kosmetolog i&nbsp;naturoterapeuta</h3><span class="job__when">05.2024 – obecnie</span></div>
+      <p class="job__org">Naturalnie Karina Zontek – Gabinet Kosmetologii i&nbsp;Naturoterapii <small>działalność gospodarcza</small></p>
+      <ul>
+        <li>Zbudowanie marki od podstaw: strategia wizerunkowa i&nbsp;komunikacyjna, kalendarz treści, grafiki, artykuły, social media.</li>
+        <li>Obsługa klientów (B2C) bezpośrednio, telefonicznie i&nbsp;mailowo, zarządzanie kalendarzem, analiza potrzeb.</li>
+        <li>Samodzielna administracja: dokumenty, rozliczenia, dokumentacja zgodna z&nbsp;RODO; wdrażanie nowych usług.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job__head"><h3 class="job__role">Opiekun klienta / Szkoleniowiec regionalny</h3><span class="job__when">05.2024 – obecnie</span></div>
+      <p class="job__org">AP Beauty <small>współpraca</small></p>
+      <ul>
+        <li>Pozyskiwanie i&nbsp;utrzymywanie długofalowych relacji B2B z&nbsp;gabinetami i&nbsp;partnerami branży beauty.</li>
+        <li>Szkolenia produktowe, sprzedażowe i&nbsp;z&nbsp;zabiegów manualnych, prezentacje ofertowe w&nbsp;terenie.</li>
+        <li>Wsparcie partnerów w&nbsp;doborze i&nbsp;wdrażaniu produktów; prezentacje, posty i&nbsp;artykuły branżowe.</li>
+      </ul>
+    </article>
+
+    <span class="pagenum">1 / 2</span>
+  </main>
+</section>
+
+<!-- ======================= STRONA 2 ======================= -->
+<section class="page">
+  <aside class="side side--p2">
+    <div>
+      <h2>Umiejętności</h2>
+      <ul>
+        <li>Prowadzenie szkoleń, prezentacji i&nbsp;wystąpień</li>
+        <li>Wdrażanie produktów na rynek</li>
+        <li>Obsługa klienta B2B i&nbsp;B2C</li>
+        <li>Oferty handlowe, negocjacje z&nbsp;dostawcami</li>
+        <li>Organizacja szkoleń i&nbsp;dużych wydarzeń</li>
+        <li>Content, social media, e-mail marketing</li>
+        <li>Redagowanie tekstów i&nbsp;artykułów</li>
+        <li>Tłumaczenie materiałów z&nbsp;angielskiego</li>
+        <li>Bazy klientów i&nbsp;raportowanie</li>
+        <li>Konsultacje kosmetologiczne na żywo i&nbsp;online</li>
+        <li>Prowadzenie działalności gospodarczej</li>
+      </ul>
+    </div>
+
+    <div>
+      <h2>Mocne strony</h2>
+      <ul>
+        <li>Organizacja czasu i&nbsp;praca pod presją</li>
+        <li>Samodzielność i&nbsp;przedsiębiorczość</li>
+        <li>Łatwość nawiązywania kontaktów</li>
+        <li>Przekładanie wiedzy eksperckiej na prosty język</li>
+        <li>Szybkie uczenie się</li>
+        <li>Empatia i&nbsp;aktywne słuchanie</li>
+      </ul>
+    </div>
+
+    <div>
+      <h2>Zainteresowania</h2>
+      <ul>
+        <li>Turystyka górska</li>
+        <li>Fotografia krajobrazowa</li>
+        <li>Czytanie</li>
+        <li>Terapie naturalne</li>
+      </ul>
+    </div>
+  </aside>
+
+  <main class="main">
+    <h2 class="sec" style="margin-top:0">Doświadczenie, c.d.</h2>
+
+    <article class="job">
+      <div class="job__head"><h3 class="job__role">Product Manager / Szkoleniowiec</h3><span class="job__when">01.2020 – 04.2024</span></div>
+      <p class="job__org">Bio-Estetic <small>pełny etat</small></p>
+      <ul>
+        <li>Inicjowanie, planowanie i&nbsp;koordynacja wprowadzania nowych produktów na rynek, od harmonogramu wdrożenia po wsparcie kampanii.</li>
+        <li>Komunikacja produktowa i&nbsp;materiały marki: katalogi online, prezentacje, tłumaczenie materiałów z&nbsp;angielskiego.</li>
+        <li>Współpraca z&nbsp;marketingiem, sprzedażą, dostawcami, drukarniami i&nbsp;podwykonawcami.</li>
+        <li>Szkolenia stacjonarne i&nbsp;online z&nbsp;konsultacji kosmetologicznej i&nbsp;diagnostyki skóry; organizacja prelekcji i&nbsp;wydarzeń.</li>
+        <li>Analiza trendów rynkowych, działań konkurencji i&nbsp;opinii klientów.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job__head"><h3 class="job__role">Opiekun klienta / Szkoleniowiec regionalny</h3><span class="job__when">01.2010 – 01.2020</span></div>
+      <p class="job__org">Bio-Estetic <small>pełny etat</small></p>
+      <ul>
+        <li>Pozyskiwanie i&nbsp;obsługa klientów biznesowych (B2B), przygotowywanie ofert handlowych.</li>
+        <li>Cykliczne szkolenia z&nbsp;zabiegów i&nbsp;sprzedaży dla gabinetów kosmetologicznych i&nbsp;medycyny estetycznej.</li>
+        <li>E-mail marketing, administrowanie grupami w&nbsp;mediach społecznościowych, artykuły do pism branżowych.</li>
+        <li>Faktury w&nbsp;WF-Mag, zamówienia i&nbsp;wysyłki, remanenty, sklep internetowy, bazy klientów i&nbsp;raporty.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job__head"><h3 class="job__role">Dermokonsultantka</h3><span class="job__when">10.2008 – 09.2009</span></div>
+      <p class="job__org">Pierre Fabre Dermo-Cosmétique</p>
+      <ul><li>Doradztwo dermokosmetyczne i&nbsp;sprzedaż w&nbsp;aptekach, dbanie o&nbsp;ekspozycję i&nbsp;standardy marki.</li></ul>
+    </article>
+
+    <article class="job">
+      <div class="job__head"><h3 class="job__role">Dermokonsultantka</h3><span class="job__when">03.2007 – 09.2008</span></div>
+      <p class="job__org">Super-Pharm Poland</p>
+      <ul><li>Indywidualne doradztwo kosmetyczne, aktywna sprzedaż i&nbsp;realizacja celów sprzedażowych, merchandising.</li></ul>
+    </article>
+
+    <h2 class="sec">Wykształcenie</h2>
+    <div class="edu">
+      <div class="edu__row"><span class="edu__when">2024 – 2026</span><div><p class="edu__what">Naturoterapeuta – kurs zawodowy naturoterapeuty i&nbsp;zielarza</p><p class="edu__where">Instytut Zielarstwa Polskiego</p></div></div>
+      <div class="edu__row"><span class="edu__when">2019 – 2021</span><div><p class="edu__what">Kosmetologia, studia licencjackie</p><p class="edu__where">Uczelnia Społeczno-Medyczna w&nbsp;Warszawie</p></div></div>
+      <div class="edu__row"><span class="edu__when">2000 – 2002</span><div><p class="edu__what">Technik usług kosmetycznych</p><p class="edu__where">Policealne Studium Kosmetyczne w&nbsp;Warszawie</p></div></div>
+    </div>
+
+    <h2 class="sec">Kursy</h2>
+    <div class="edu">
+      <div class="edu__row"><span class="edu__when">04 – 10.2026</span><div><p class="edu__what">Kurs aromaterapii</p></div></div>
+      <div class="edu__row"><span class="edu__when">08.2026</span><div><p class="edu__what">Kurs edukatora – opieka okołomenopauzalna</p><p class="edu__where">Holistyczne podejście i&nbsp;dedykowane techniki masażu</p></div></div>
+      <div class="edu__row"><span class="edu__when">11.2025</span><div><p class="edu__what">Kurs baniek lekarskich</p><p class="edu__where">TEB Edukacja, Bielsko-Biała</p></div></div>
+    </div>
+
+    <p class="rodo">Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z&nbsp;Rozporządzeniem Parlamentu Europejskiego i&nbsp;Rady (UE) 2016/679 z&nbsp;dnia 27 kwietnia 2016&nbsp;r. w&nbsp;sprawie ochrony osób fizycznych w&nbsp;związku z&nbsp;przetwarzaniem danych osobowych i&nbsp;w&nbsp;sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (RODO).</p>
+    <span class="pagenum">2 / 2</span>
+  </main>
+</section>
+</body>
+</html>

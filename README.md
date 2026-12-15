@@ -28,7 +28,7 @@ assets/cv/            Karina-Zontek-CV.pdf (na razie placeholder)
 | Zdjęcia z pracy | `praca-01.jpg`, `praca-02.jpg` (1200×800) | + warianty `-600` / `-1200` |
 | Zdjęcia ze szkoleń | `szkolenie-01.jpg` … `szkolenie-15.jpg` (1200×900) | + krótki opis każdego zdjęcia do tekstu alt |
 | Obraz do udostępnień | `assets/img/og-image.jpg` (1200×630) | |
-| CV | `assets/cv/Karina-Zontek-CV.pdf` | |
+| CV | `assets/cv/Karina-Zontek-CV.pdf` | gotowe; źródło w `assets/cv/zrodlo/` |
 | Kursy | `assets/data/kursy.json` | na razie 3 wpisy-szablony; patrz niżej |
 
 Warianty zdjęć (z dowolnego zdjęcia źródłowego, ImageMagick):
@@ -40,6 +40,14 @@ for w in 480 800; do
   convert portret.jpg -resize ${w}x portret-$w.avif
 done
 convert portret.jpg -resize 480x portret-480.jpg
+```
+
+## CV w PDF
+
+`assets/cv/Karina-Zontek-CV.pdf` powstaje z `assets/cv/zrodlo/cv.html` (te same kolory i czcionki co strona). Po zmianie treści w `cv.html` wygeneruj PDF ponownie:
+
+```bash
+cd assets/cv/zrodlo && node render.js   # wymaga Node.js i pakietu playwright
 ```
 
 ## Kursy (`assets/data/kursy.json`)
