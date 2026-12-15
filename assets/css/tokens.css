@@ -47,7 +47,6 @@
   --on-plane:   var(--paper-100);   /* 7.3:1 */
   --on-plane-muted: var(--sage-soft-light); /* 6.0:1 */
   --accent-hover: #8c4062;        /* akcent przyciemniony */
-  --header-bg:  rgba(243, 248, 244, 0.9);
   --plane-track: #4e7057;         /* tor osi kariery na płaszczyźnie */
   --plane-rule:  #6d8975;         /* linia podziału na płaszczyźnie */
   --fab-shadow: 0 6px 20px rgba(19, 38, 30, 0.18);
@@ -116,7 +115,6 @@
   --on-plane-muted: var(--mist-300);
   --img-filter: brightness(0.92);
   --accent-hover: #e8a0bc;
-  --header-bg:  rgba(15, 25, 19, 0.9);
   --plane-track: #3c5643;
   --plane-rule:  #5c7262;
   --fab-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
@@ -131,7 +129,7 @@
     --brand: var(--sage-300); --brand-soft: var(--sage-soft-dark); --accent: var(--rose-300);
     --on-accent: var(--night-900); --plane: var(--sage-800); --on-plane: var(--mist-100);
     --on-plane-muted: var(--mist-300); --img-filter: brightness(0.92);
-    --accent-hover: #e8a0bc; --header-bg: rgba(15, 25, 19, 0.9);
+    --accent-hover: #e8a0bc;
     --plane-track: #3c5643; --plane-rule: #5c7262; --fab-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
     --tile-shadow: 0 14px 32px rgba(0, 0, 0, 0.35); --stack-shadow: 0 -8px 24px rgba(0, 0, 0, 0.3);
     color-scheme: dark;

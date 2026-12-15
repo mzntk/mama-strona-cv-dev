@@ -702,6 +702,32 @@
   }
 
   /* ---------------------------------------------------------------------
+     Pływający przycisk CV (telefon) — tylko gdy nie widać innego linku do CV
+     --------------------------------------------------------------------- */
+  function initFab() {
+    var fab = $('.fab-cv');
+    if (!fab) return;
+    if (!('IntersectionObserver' in window)) { fab.classList.add('is-shown'); return; }
+    var watched = $$('main a[href$=".pdf"], .site-footer, [data-fab-hide]');
+    var visible = [];
+    var update = function () {
+      var show = visible.length === 0 && window.scrollY > 120;
+      fab.classList.toggle('is-shown', show);
+    };
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        var i = visible.indexOf(e.target);
+        if (e.isIntersecting && i < 0) visible.push(e.target);
+        if (!e.isIntersecting && i > -1) visible.splice(i, 1);
+      });
+      update();
+    });
+    watched.forEach(function (el) { io.observe(el); });
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+  }
+
+  /* ---------------------------------------------------------------------
      14. Drobiazgi
      --------------------------------------------------------------------- */
   function initYear() {
@@ -721,7 +747,7 @@
     root.classList.add('js');
     [initTheme, initMotion, initHeader, initMenu, initCareer, initCopy, initYear,
       initReveal, initCount, initRoles, initBand, initMagnetic, initParallax,
-      initXp, initGallery, initTrail, initCourses].forEach(safe);
+      initXp, initGallery, initTrail, initCourses, initFab].forEach(safe);
     window.addEventListener('storage', function (e) {
       if (e.key === MOTION_KEY) computeMotion();
       if (e.key === THEME_KEY && (e.newValue === 'light' || e.newValue === 'dark')) applyTheme(e.newValue);
