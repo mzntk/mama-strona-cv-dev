@@ -4,11 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const { chromium } = require('playwright');
 (async () => {
-  const qr = fs.readFileSync(path.join(__dirname, 'qr.svg'), 'utf8')
-    .replace(/<\?xml[^>]*>/, '').trim()
-    .replace(/width="[^"]*" height="[^"]*" /, '')
-    .replace('<svg ', '<svg aria-hidden="true" ');
-  const html = fs.readFileSync(path.join(__dirname, 'cv.html'), 'utf8').replace('__QR__', qr);
+  const html = fs.readFileSync(path.join(__dirname, 'cv.html'), 'utf8');
   const tmp = path.join(__dirname, '.cv-build.html');
   fs.writeFileSync(tmp, html);
   const browser = await chromium.launch();
