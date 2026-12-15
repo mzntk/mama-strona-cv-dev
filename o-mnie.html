@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>O mnie – Karina Zontek</title>
+  <meta name="description" content="Profil zawodowy Kariny Zontek: wykształcenie, kursy i certyfikaty, umiejętności twarde i miękkie oraz języki.">
+  <link rel="canonical" href="https://mzntk.github.io/mama-strona-cv-dev/o-mnie.html">
+
+  <meta name="theme-color" content="#f3f8f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1913" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+
+  <!-- Motyw i animacje ustawione przed renderem (bez migania) -->
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, m = null;
+      try { t = localStorage.getItem('kz-theme'); m = localStorage.getItem('kz-motion'); } catch (e) {}
+      var mm = function (q) { return !!(window.matchMedia && window.matchMedia(q).matches); };
+      if (t !== 'light' && t !== 'dark') t = mm('(prefers-color-scheme: dark)') ? 'dark' : 'light';
+      d.setAttribute('data-theme', t);
+      d.style.colorScheme = t;
+      d.setAttribute('data-motion', (m === 'off' || mm('(prefers-reduced-motion: reduce)')) ? 'reduce' : 'full');
+      d.className += ' js';
+      var c = t === 'dark' ? '#0f1913' : '#f3f8f4';
+      var metas = document.querySelectorAll('meta[name="theme-color"]');
+      for (var i = 0; i < metas.length; i++) { metas[i].setAttribute('content', c); metas[i].removeAttribute('media'); }
+      window.addEventListener('pagereveal', function (e) {
+        if (e.viewTransition && d.getAttribute('data-motion') === 'reduce') e.viewTransition.skipTransition();
+      });
+    })();
+  </script>
+
+  <!-- Fonty: Poltawski Nowy (nagłówki) + Schibsted Grotesk (tekst) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poltawski+Nowy:wght@400..700&amp;family=Schibsted+Grotesk:wght@400..700&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poltawski+Nowy:wght@400..700&amp;family=Schibsted+Grotesk:wght@400..700&amp;display=swap">
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="Karina Zontek – CV">
+  <meta property="og:title" content="O mnie – Karina Zontek">
+  <meta property="og:description" content="Profil zawodowy Kariny Zontek: wykształcenie, kursy i certyfikaty, umiejętności twarde i miękkie oraz języki.">
+  <meta property="og:url" content="https://mzntk.github.io/mama-strona-cv-dev/o-mnie.html">
+  <meta property="og:image" content="https://mzntk.github.io/mama-strona-cv-dev/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Karina Zontek – szkoleniowiec, product manager, opiekun klienta B2B">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="O mnie – Karina Zontek">
+  <meta name="twitter:description" content="Profil zawodowy Kariny Zontek: wykształcenie, kursy i certyfikaty, umiejętności twarde i miękkie oraz języki.">
+  <meta name="twitter:image" content="https://mzntk.github.io/mama-strona-cv-dev/assets/img/og-image.jpg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "name": "O mnie – Karina Zontek",
+    "description": "Profil zawodowy Kariny Zontek: wykształcenie, kursy i certyfikaty, umiejętności twarde i miękkie oraz języki.",
+    "url": "https://mzntk.github.io/mama-strona-cv-dev/o-mnie.html",
+    "inLanguage": "pl",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Karina Zontek – CV",
+      "url": "https://mzntk.github.io/mama-strona-cv-dev/"
+    },
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://mzntk.github.io/mama-strona-cv-dev/#karina-zontek",
+      "name": "Karina Zontek",
+      "url": "https://mzntk.github.io/mama-strona-cv-dev/"
+    },
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Start",
+          "item": "https://mzntk.github.io/mama-strona-cv-dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "O mnie",
+          "item": "https://mzntk.github.io/mama-strona-cv-dev/o-mnie.html"
+        }
+      ]
+    }
+  }
+  </script>
+
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#tresc">Przejdź do treści</a>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="wordmark" href="./" aria-label="Karina Zontek – strona główna">Karina Zontek</a>
+
+      <nav class="site-nav" id="menu" aria-label="Główna nawigacja">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="./">Start</a></li>
+          <li><a class="nav__link" href="o-mnie.html" aria-current="page">O mnie</a></li>
+          <li><a class="nav__link" href="doswiadczenie.html">Doświadczenie</a></li>
+          <li><a class="nav__link" href="kontakt.html">Kontakt</a></li>
+        </ul>
+        <div class="nav__extra">
+          <div class="nav__theme">
+            <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Włącz ciemny motyw">
+              <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>
+              <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+            </button>
+            <span data-theme-label aria-hidden="true">Ciemny motyw</span>
+          </div>
+          <a class="btn btn--accent" href="assets/cv/Karina-Zontek-CV.pdf" download>Pobierz CV (PDF)</a>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Włącz ciemny motyw">
+          <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>
+          <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+        </button>
+        <a class="btn btn--accent btn--sm header__cv" href="assets/cv/Karina-Zontek-CV.pdf" download>Pobierz CV</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="menu" aria-label="Otwórz menu">
+          <span class="menu-toggle__bars" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="tresc">
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="container page-head__grid page-head__grid--media">
+        <div>
+          <h1 id="page-title" class="page-title"><span class="line"><span>O mnie</span></span></h1>
+          <p class="page-lead">Łączę szkolenia, pracę z&nbsp;klientem, zarządzanie produktem i&nbsp;prowadzenie własnej działalności.</p>
+          <p class="page-head__text">Wykształcenie, kursy, umiejętności i&nbsp;języki w&nbsp;jednym miejscu.</p>
+        </div>
+        <div class="page-head__media">
+            <picture>
+              <source type="image/avif" srcset="assets/img/praca-01-600.avif 600w, assets/img/praca-01-1200.avif 1200w" sizes="(min-width: 48em) 40vw, 100vw">
+              <source type="image/webp" srcset="assets/img/praca-01-600.webp 600w, assets/img/praca-01-1200.webp 1200w" sizes="(min-width: 48em) 40vw, 100vw">
+              <img src="assets/img/praca-01.jpg" srcset="assets/img/praca-01-600.jpg 600w, assets/img/praca-01.jpg 1200w" sizes="(min-width: 48em) 40vw, 100vw" width="1200" height="800" alt="Karina Zontek przy pracy" fetchpriority="high" decoding="async">
+            </picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-label="Profil zawodowy">
+      <div class="container bento">
+        <article class="tile tile--profil" aria-labelledby="profil-title" data-reveal>
+          <h2 id="profil-title" class="sr-only">Profil</h2>
+          <p class="tile__lead">Od 2007 roku pracuję z&nbsp;ludźmi i&nbsp;z&nbsp;wiedzą, którą trzeba dobrze przekazać.</p>
+          <div class="tile__body">
+            <p>Przez wiele lat jako szkoleniowiec uczyłam zespoły gabinetów kosmetologicznych zaawansowanych procedur zabiegowych oraz prowadzenia rzetelnych, merytorycznych konsultacji.</p>
+            <p>Jako product manager koordynowałam wprowadzanie nowych produktów na rynek: od harmonogramu wdrożenia, przez materiały i&nbsp;komunikację produktową, po wsparcie kampanii.</p>
+            <p>W&nbsp;2024 roku założyłam własną działalność, w&nbsp;której samodzielnie odpowiadam za komunikację, obsługę klientów i&nbsp;administrację. Równolegle współpracuję z&nbsp;firmami jako szkoleniowiec i&nbsp;opiekun klientów biznesowych.</p>
+            <p>Pracuję w&nbsp;oparciu o&nbsp;wiedzę akademicką i&nbsp;stale uczę się nowych rzeczy: po kosmetologii przyszedł czas na naturoterapię i&nbsp;narzędzia AI.</p>
+          </div>
+        </article>
+
+        <article class="tile tile--wart" aria-labelledby="wart-title" data-reveal>
+          <h2 id="wart-title" class="tile__title">Wartości</h2>
+          <dl class="values">
+            <div>
+              <dt>Bez dróg na skróty</dt>
+              <dd>Rzetelne efekty wymagają czasu, wiedzy i&nbsp;cierpliwości.</dd>
+            </div>
+            <div>
+              <dt>Patrzę na całość</dt>
+              <dd>Zanim coś zaproponuję, chcę zrozumieć potrzeby, kontekst i&nbsp;możliwości.</dd>
+            </div>
+            <div>
+              <dt>Ciągle się uczę</dt>
+              <dd>Od kosmetologii przez naturoterapię po narzędzia AI.</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="tile tile--edu" aria-labelledby="edu-title" data-reveal>
+          <h2 id="edu-title" class="tile__title">Wykształcenie</h2>
+          <ol class="edu" role="list">
+            <li>
+              <span class="edu__years">2024–2026</span>
+              <span class="edu__what">Naturoterapeuta</span>
+              <span class="edu__where">Instytut Zielarstwa Polskiego</span>
+            </li>
+            <li>
+              <span class="edu__years">2019–2021</span>
+              <span class="edu__what">Kosmetologia, studia licencjackie</span>
+              <span class="edu__where">Uczelnia Społeczno-Medyczna w&nbsp;Warszawie</span>
+            </li>
+          </ol>
+          <p class="edu-note">Od kosmetologii do naturoterapii: łączę wiedzę akademicką z&nbsp;podejściem, które obejmuje całość.</p>
+        </article>
+
+        <article class="tile tile--hard" aria-labelledby="hard-title" data-reveal>
+          <h2 id="hard-title" class="tile__title">Umiejętności twarde</h2>
+          <ul class="list-plain" role="list">
+              <li>Prowadzenie szkoleń i&nbsp;prezentacji</li>
+              <li>Wdrażanie produktów na rynek (product management)</li>
+              <li>Obsługa klienta B2B i&nbsp;B2C</li>
+              <li>Przygotowywanie ofert handlowych</li>
+              <li>Analiza trendów rynkowych i&nbsp;konkurencji</li>
+              <li>Content i&nbsp;social media</li>
+              <li>E-mail marketing</li>
+              <li>Prowadzenie baz danych klientów i&nbsp;raportowanie</li>
+              <li>Organizacja wydarzeń</li>
+              <li>Obsługa sklepu internetowego</li>
+              <li>WF-Mag</li>
+              <li>MS Office</li>
+              <li>Narzędzia generatywnej AI (głównie Google Gemini)</li>
+              <li>Dokumentacja zgodna z&nbsp;RODO</li>
+              <li>Doradztwo dermokosmetyczne</li>
+          </ul>
+        </article>
+
+        <article class="tile tile--soft" aria-labelledby="soft-title" data-reveal>
+          <h2 id="soft-title" class="tile__title">Umiejętności miękkie</h2>
+          <ul class="list-plain" role="list">
+              <li>Zarządzanie czasem</li>
+              <li>Praca w&nbsp;zespole i&nbsp;współpraca między działami</li>
+              <li>Komunikacja i&nbsp;wystąpienia publiczne</li>
+              <li>Przekładanie wiedzy eksperckiej na prosty język korzyści</li>
+              <li>Budowanie długofalowych relacji</li>
+              <li>Samodzielność i&nbsp;przedsiębiorczość</li>
+              <li>Organizacja i&nbsp;planowanie</li>
+              <li>Analiza potrzeb klienta</li>
+              <li>Negocjacje z&nbsp;dostawcami</li>
+              <li>Szybkie uczenie się i&nbsp;adaptacja</li>
+              <li>Empatia i&nbsp;aktywne słuchanie</li>
+          </ul>
+        </article>
+
+        <article class="tile tile--lang" aria-labelledby="lang-title" data-reveal>
+          <h2 id="lang-title" class="tile__title">Języki</h2>
+          <ul class="langs" role="list">
+            <li><span class="langs__name">polski</span> <span class="cefr cefr--native">ojczysty</span></li>
+            <li><span class="langs__name">angielski</span> <span class="cefr">B1</span></li>
+            <li><span class="langs__name">niemiecki</span> <span class="cefr">A1/A2</span></li>
+          </ul>
+          <p class="langs-note">Poziomy według skali CEFR (A1–C2).</p>
+        </article>
+
+        <article class="tile tile--kursy" id="kursy" aria-labelledby="kursy-title" data-courses data-reveal>
+          <div class="courses__head">
+            <h2 id="kursy-title" class="tile__title">Kursy i&nbsp;certyfikaty</h2>
+            <p class="courses__count" data-courses-count>3 ukończone kursy</p>
+          </div>
+          <div class="filters" role="group" aria-label="Filtruj kursy według kategorii" hidden></div>
+          <ul class="courses" role="list" data-src="assets/data/kursy.json">
+              <li class="course" data-category="Kosmetologia">
+                <p class="course__cat">Kosmetologia</p>
+                <h3 class="course__name">[DO UZUPEŁNIENIA] Nazwa kursu</h3>
+                <p class="course__meta">[DO UZUPEŁNIENIA] Organizator</p>
+              </li>
+              <li class="course" data-category="Narzędzia cyfrowe">
+                <p class="course__cat">Narzędzia cyfrowe</p>
+                <h3 class="course__name">[DO UZUPEŁNIENIA] Nazwa kursu</h3>
+                <p class="course__meta">[DO UZUPEŁNIENIA] Organizator</p>
+              </li>
+              <li class="course" data-category="Komunikacja">
+                <p class="course__cat">Komunikacja</p>
+                <h3 class="course__name">[DO UZUPEŁNIENIA] Nazwa kursu</h3>
+                <p class="course__meta">[DO UZUPEŁNIENIA] Organizator</p>
+              </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="next-title">
+      <div class="container">
+        <h2 id="next-title" class="section-title" data-reveal="title">Przebieg pracy</h2>
+        <p class="section-intro" data-reveal>Pełny przebieg pracy od 2007 roku, z&nbsp;zakresem obowiązków na każdym stanowisku.</p>
+        <div class="btn-row" style="margin-top: var(--sp-5)" data-reveal>
+          <a class="btn btn--accent" href="doswiadczenie.html" data-magnetic>Doświadczenie zawodowe</a>
+          <a class="btn btn--line" href="kontakt.html" data-magnetic>Kontakt</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <p>© <span data-year>2026</span> Karina Zontek</p>
+      <nav aria-label="Nawigacja w stopce">
+        <ul class="footer__links" role="list">
+          <li><a href="./">Start</a></li>
+          <li><a href="o-mnie.html">O mnie</a></li>
+          <li><a href="doswiadczenie.html">Doświadczenie</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+      <button class="motion-toggle" type="button" data-motion-toggle aria-pressed="false">
+        <span class="motion-toggle__box" aria-hidden="true"></span>
+        <span data-motion-label>Bez animacji</span>
+      </button>
+    </div>
+    <a class="btn btn--accent fab-cv" href="assets/cv/Karina-Zontek-CV.pdf" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4.5 20.5h15"/></svg>
+      Pobierz CV (PDF)
+    </a>
+  </footer>
+
+  <div id="live-region" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

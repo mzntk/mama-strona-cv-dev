@@ -170,27 +170,41 @@
         </div>
 
         <div class="hero__body">
+          <p class="hero__roles"><span class="sr-only">Szkoleniowiec, edukator, product manager, opiekun klienta B2B, kosmetolog</span><span class="roles" data-roles aria-hidden="true"><span class="roles__item">Szkoleniowiec</span><span class="roles__item">Edukator</span><span class="roles__item">Product manager</span><span class="roles__item">Opiekun klienta B2B</span><span class="roles__item">Kosmetolog</span></span></p>
           <p class="hero__lede">Szkoleniowiec, edukator, product manager i&nbsp;opiekun klientów biznesowych. Prowadzę też własną działalność jako kosmetolog i&nbsp;naturoterapeuta. Stale uczę się nowych rzeczy.</p>
           <div class="btn-row">
-            <a class="btn btn--accent" href="assets/cv/Karina-Zontek-CV.pdf" download>
+            <a class="btn btn--accent" href="assets/cv/Karina-Zontek-CV.pdf" download data-magnetic>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4.5 20.5h15"/></svg>
               Pobierz CV (PDF)
             </a>
-            <a class="btn btn--line" href="#kontakt">Kontakt</a>
+            <a class="btn btn--line" href="#kontakt" data-magnetic>Kontakt</a>
           </div>
         </div>
       </div>
     </section>
 
+
+    <!-- ============ WSTĘGA KOMPETENCJI ============ -->
+    <div class="band" data-band>
+      <div class="band__track" aria-hidden="true">
+        <ul class="band__list" role="list"><li>Szkolenia i&nbsp;prezentacje</li><li>Wdrażanie produktów na rynek</li><li>Obsługa klienta B2B i&nbsp;B2C</li><li>Oferty handlowe</li><li>Analiza trendów</li><li>Content i&nbsp;social media</li><li>E-mail marketing</li><li>Organizacja wydarzeń</li><li>Wystąpienia publiczne</li><li>Narzędzia AI</li></ul>
+        <ul class="band__list" role="list"><li>Szkolenia i&nbsp;prezentacje</li><li>Wdrażanie produktów na rynek</li><li>Obsługa klienta B2B i&nbsp;B2C</li><li>Oferty handlowe</li><li>Analiza trendów</li><li>Content i&nbsp;social media</li><li>E-mail marketing</li><li>Organizacja wydarzeń</li><li>Wystąpienia publiczne</li><li>Narzędzia AI</li></ul>
+      </div>
+      <button class="band__pause" type="button" aria-pressed="false" aria-label="Zatrzymaj przesuwanie paska kompetencji">
+        <svg class="i-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg>
+        <svg class="i-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4 2.5v11a.8.8 0 0 0 1.2.7l9-5.5a.8.8 0 0 0 0-1.4l-9-5.5A.8.8 0 0 0 4 2.5Z"/></svg>
+      </button>
+    </div>
+
     <!-- ============ PRZEBIEG PRACY — oś 2007–2026 ============ -->
     <section class="section section--plane" aria-labelledby="career-title">
       <div class="container">
         <div class="career__head">
-          <h2 id="career-title" class="section-title">Przebieg pracy 2007–2026</h2>
-          <p class="section-intro">Od doradztwa w&nbsp;punktach sprzedaży, przez dziesięć lat szkoleń i&nbsp;obsługi klientów biznesowych, po zarządzanie produktem i&nbsp;własną działalność. Od 2024 roku łączę kilka ról jednocześnie.</p>
+          <h2 id="career-title" class="section-title" data-reveal="title">Przebieg pracy 2007–2026</h2>
+          <p class="section-intro" data-reveal>Od doradztwa w&nbsp;punktach sprzedaży, przez dziesięć lat szkoleń i&nbsp;obsługi klientów biznesowych, po zarządzanie produktem i&nbsp;własną działalność. Od 2024 roku łączę kilka ról jednocześnie.</p>
         </div>
 
-        <ol class="career" role="list" data-career>
+        <ol class="career" role="list" data-career data-reveal-stagger="70">
           <li class="career__row">
             <p class="career__role">Dermokonsultantka <span class="career__when">03.2007–09.2009</span></p>
             <div class="career__track" aria-hidden="true">
@@ -219,7 +233,7 @@
             <div class="career__track" aria-hidden="true"><span class="career__bar career__bar--open" style="--s: 235; --e: 240"></span></div>
           </li>
         </ol>
-        <div class="career__axis" aria-hidden="true">
+        <div class="career__axis" aria-hidden="true" data-reveal>
           <span style="--s: 0">2007</span>
           <span class="minor" style="--s: 36">2010</span>
           <span class="minor" style="--s: 96">2015</span>
@@ -228,23 +242,23 @@
           <span style="--s: 240">2026</span>
         </div>
 
-        <dl class="facts">
-          <div><dt>od 2007</dt><dd>aktywna zawodowo</dd></div>
-          <div><dt>15+</dt><dd>lat prowadzenia szkoleń</dd></div>
-          <div><dt>6</dt><dd>firm i&nbsp;marek</dd></div>
-          <div><dt>3</dt><dd>języki: polski, angielski B1, niemiecki A1/A2</dd></div>
+        <dl class="facts" data-reveal-stagger="90">
+          <div><dt>od <span data-count="2007" data-count-from="1990">2007</span></dt><dd>aktywna zawodowo</dd></div>
+          <div><dt><span data-count="15">15</span>+</dt><dd>lat prowadzenia szkoleń</dd></div>
+          <div><dt><span data-count="6">6</span></dt><dd>firm i&nbsp;marek</dd></div>
+          <div><dt><span data-count="3">3</span></dt><dd>języki: polski, angielski B1, niemiecki A1/A2</dd></div>
         </dl>
 
-        <p class="career-more"><a class="text-link" href="doswiadczenie.html">Pełny opis doświadczenia</a></p>
+        <p class="career-more" data-reveal><a class="text-link" href="doswiadczenie.html">Pełny opis doświadczenia</a></p>
       </div>
     </section>
 
     <!-- ============ KOMPETENCJE ============ -->
     <section class="section" aria-labelledby="skills-title">
       <div class="container">
-        <h2 id="skills-title" class="section-title">Zakres kompetencji</h2>
-        <p class="section-intro">Doświadczenie, które przydaje się w&nbsp;szkoleniach, sprzedaży, marketingu i&nbsp;administracji.</p>
-        <div class="skills">
+        <h2 id="skills-title" class="section-title" data-reveal="title">Zakres kompetencji</h2>
+        <p class="section-intro" data-reveal>Doświadczenie, które przydaje się w&nbsp;szkoleniach, sprzedaży, marketingu i&nbsp;administracji.</p>
+        <div class="skills" data-reveal-stagger="90">
           <div class="skills__group">
             <h3>Szkolenia i&nbsp;komunikacja</h3>
             <ul role="list">
@@ -289,11 +303,11 @@
     <section class="section section--tint" aria-labelledby="approach-title">
       <div class="container approach">
         <div>
-          <h2 id="approach-title" class="section-title">Jak pracuję</h2>
-          <p class="approach__lead">Przekładam specjalistyczną wiedzę na język zrozumiały dla klientów, zespołów i&nbsp;partnerów biznesowych.</p>
-          <p class="approach__more"><a class="text-link" href="o-mnie.html">Więcej o mnie</a></p>
+          <h2 id="approach-title" class="section-title" data-reveal="title">Jak pracuję</h2>
+          <p class="approach__lead" data-reveal>Przekładam specjalistyczną wiedzę na język zrozumiały dla klientów, zespołów i&nbsp;partnerów biznesowych.</p>
+          <p class="approach__more" data-reveal><a class="text-link" href="o-mnie.html">Więcej o mnie</a></p>
         </div>
-        <dl class="values">
+        <dl class="values" data-reveal-stagger="100">
           <div>
             <dt>Bez dróg na skróty</dt>
             <dd>Rzetelne efekty wymagają czasu, wiedzy i&nbsp;cierpliwości.</dd>
@@ -313,15 +327,15 @@
     <!-- ============ KONTAKT ============ -->
     <section class="section" id="kontakt" aria-labelledby="contact-title">
       <div class="container">
-        <h2 id="contact-title" class="section-title">Kontakt</h2>
-        <div class="reach">
+        <h2 id="contact-title" class="section-title" data-reveal="title">Kontakt</h2>
+        <div class="reach" data-reveal-stagger="100">
           <div class="reach__item">
             <span class="reach__label">Telefon</span>
             <a class="reach__value" href="tel:+48606615472">606&nbsp;615&nbsp;472</a>
             <div class="reach__actions">
               <button class="btn btn--line btn--sm copy-btn" type="button" data-copy="606 615 472" hidden>
                 <span class="copy-btn__label">Skopiuj numer</span>
-                <span class="copy-btn__done" aria-hidden="true">Skopiowano</span>
+                <span class="copy-btn__done" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Skopiowano</span>
               </button>
             </div>
           </div>
@@ -331,12 +345,12 @@
             <div class="reach__actions">
               <button class="btn btn--line btn--sm copy-btn" type="button" data-copy="karina.zontek27@gmail.com" hidden>
                 <span class="copy-btn__label">Skopiuj adres</span>
-                <span class="copy-btn__done" aria-hidden="true">Skopiowano</span>
+                <span class="copy-btn__done" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Skopiowano</span>
               </button>
             </div>
           </div>
         </div>
-        <div class="reach__more">
+        <div class="reach__more" data-reveal>
           <a class="text-link" href="https://www.linkedin.com/in/karina-zontek/" rel="noopener" target="_blank">LinkedIn<span class="sr-only"> (otwiera się w nowej karcie)</span></a>
           <a class="text-link" href="https://instagram.com/karina_zontek_naturalnie" rel="noopener" target="_blank">Instagram<span class="sr-only"> (otwiera się w nowej karcie)</span></a>
           <a class="text-link" href="assets/cv/Karina-Zontek-CV.pdf" download>CV w PDF</a>
