@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kontakt – Karina Zontek</title>
+  <meta name="description" content="Kontakt z Kariną Zontek: telefon, e-mail, LinkedIn, Instagram i CV w PDF.">
+  <link rel="canonical" href="https://mzntk.github.io/mama-strona-cv-dev/kontakt.html">
+
+  <meta name="theme-color" content="#f3f8f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1913" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+
+  <!-- Motyw i animacje ustawione przed renderem (bez migania) -->
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, m = null;
+      try { t = localStorage.getItem('kz-theme'); m = localStorage.getItem('kz-motion'); } catch (e) {}
+      var mm = function (q) { return !!(window.matchMedia && window.matchMedia(q).matches); };
+      if (t !== 'light' && t !== 'dark') t = mm('(prefers-color-scheme: dark)') ? 'dark' : 'light';
+      d.setAttribute('data-theme', t);
+      d.style.colorScheme = t;
+      d.setAttribute('data-motion', (m === 'off' || mm('(prefers-reduced-motion: reduce)')) ? 'reduce' : 'full');
+      d.className += ' js';
+      var c = t === 'dark' ? '#0f1913' : '#f3f8f4';
+      var metas = document.querySelectorAll('meta[name="theme-color"]');
+      for (var i = 0; i < metas.length; i++) { metas[i].setAttribute('content', c); metas[i].removeAttribute('media'); }
+      window.addEventListener('pagereveal', function (e) {
+        if (e.viewTransition && d.getAttribute('data-motion') === 'reduce') e.viewTransition.skipTransition();
+      });
+    })();
+  </script>
+
+  <!-- Fonty: Poltawski Nowy (nagłówki) + Schibsted Grotesk (tekst) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poltawski+Nowy:wght@400..700&amp;family=Schibsted+Grotesk:wght@400..700&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poltawski+Nowy:wght@400..700&amp;family=Schibsted+Grotesk:wght@400..700&amp;display=swap">
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="Karina Zontek – CV">
+  <meta property="og:title" content="Kontakt – Karina Zontek">
+  <meta property="og:description" content="Kontakt z Kariną Zontek: telefon, e-mail, LinkedIn, Instagram i CV w PDF.">
+  <meta property="og:url" content="https://mzntk.github.io/mama-strona-cv-dev/kontakt.html">
+  <meta property="og:image" content="https://mzntk.github.io/mama-strona-cv-dev/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Karina Zontek – szkoleniowiec, product manager, opiekun klienta B2B">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kontakt – Karina Zontek">
+  <meta name="twitter:description" content="Kontakt z Kariną Zontek: telefon, e-mail, LinkedIn, Instagram i CV w PDF.">
+  <meta name="twitter:image" content="https://mzntk.github.io/mama-strona-cv-dev/assets/img/og-image.jpg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Kontakt – Karina Zontek",
+    "description": "Kontakt z Kariną Zontek: telefon, e-mail, LinkedIn, Instagram i CV w PDF.",
+    "url": "https://mzntk.github.io/mama-strona-cv-dev/kontakt.html",
+    "inLanguage": "pl",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Karina Zontek – CV",
+      "url": "https://mzntk.github.io/mama-strona-cv-dev/"
+    },
+    "about": {
+      "@type": "Person",
+      "@id": "https://mzntk.github.io/mama-strona-cv-dev/#karina-zontek",
+      "name": "Karina Zontek",
+      "url": "https://mzntk.github.io/mama-strona-cv-dev/"
+    },
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Start",
+          "item": "https://mzntk.github.io/mama-strona-cv-dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Kontakt",
+          "item": "https://mzntk.github.io/mama-strona-cv-dev/kontakt.html"
+        }
+      ]
+    }
+  }
+  </script>
+
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#tresc">Przejdź do treści</a>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="wordmark" href="./" aria-label="Karina Zontek – strona główna">Karina Zontek</a>
+
+      <nav class="site-nav" id="menu" aria-label="Główna nawigacja">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="./">Start</a></li>
+          <li><a class="nav__link" href="o-mnie.html">O mnie</a></li>
+          <li><a class="nav__link" href="doswiadczenie.html">Doświadczenie</a></li>
+          <li><a class="nav__link" href="kontakt.html" aria-current="page">Kontakt</a></li>
+        </ul>
+        <div class="nav__extra">
+          <div class="nav__theme">
+            <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Włącz ciemny motyw">
+              <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>
+              <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+            </button>
+            <span data-theme-label aria-hidden="true">Ciemny motyw</span>
+          </div>
+          <a class="btn btn--accent" href="assets/cv/Karina-Zontek-CV.pdf" download>Pobierz CV (PDF)</a>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Włącz ciemny motyw">
+          <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>
+          <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+        </button>
+        <a class="btn btn--accent btn--sm header__cv" href="assets/cv/Karina-Zontek-CV.pdf" download>Pobierz CV</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="menu" aria-label="Otwórz menu">
+          <span class="menu-toggle__bars" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="tresc">
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="container">
+        <h1 id="page-title" class="page-title"><span class="line"><span>Kontakt</span></span></h1>
+        <p class="page-lead">Zadzwoń, napisz albo pobierz CV.</p>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-label="Dane kontaktowe">
+      <div class="container contact-grid" data-reveal-stagger="80">
+        <div class="contact-tile">
+          <h2 class="contact-tile__label">Telefon</h2>
+          <a class="contact-tile__value" href="tel:+48606615472">606&nbsp;615&nbsp;472</a>
+          <div class="btn-row">
+            <a class="btn btn--accent" href="tel:+48606615472" data-magnetic>Zadzwoń</a>
+            <button class="btn btn--line copy-btn" type="button" data-copy="606 615 472" hidden>
+              <span class="copy-btn__label">Skopiuj numer</span>
+              <span class="copy-btn__done" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Skopiowano</span>
+            </button>
+          </div>
+        </div>
+        <div class="contact-tile contact-tile--wide">
+          <h2 class="contact-tile__label">E-mail</h2>
+          <a class="contact-tile__value contact-tile__value--mail" href="mailto:karina.zontek27@gmail.com">karina.zontek27<wbr>@gmail.com</a>
+          <div class="btn-row">
+            <a class="btn btn--accent" href="mailto:karina.zontek27@gmail.com" data-magnetic>Napisz</a>
+            <button class="btn btn--line copy-btn" type="button" data-copy="karina.zontek27@gmail.com" hidden>
+              <span class="copy-btn__label">Skopiuj adres</span>
+              <span class="copy-btn__done" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Skopiowano</span>
+            </button>
+          </div>
+        </div>
+        <div class="contact-tile">
+          <h2 class="contact-tile__label">LinkedIn</h2>
+          <p class="contact-tile__value">karina-zontek</p>
+          <div class="btn-row">
+            <a class="btn btn--line" href="https://www.linkedin.com/in/karina-zontek/" rel="noopener" target="_blank" data-magnetic>Otwórz profil<span class="sr-only"> (otwiera się w nowej karcie)</span></a>
+          </div>
+        </div>
+        <div class="contact-tile">
+          <h2 class="contact-tile__label">Instagram</h2>
+          <p class="contact-tile__value">@karina_zontek_<wbr>naturalnie</p>
+          <div class="btn-row">
+            <a class="btn btn--line" href="https://instagram.com/karina_zontek_naturalnie" rel="noopener" target="_blank" data-magnetic>Otwórz profil<span class="sr-only"> (otwiera się w nowej karcie)</span></a>
+          </div>
+        </div>
+        <div class="contact-tile contact-tile--plane">
+          <h2 class="contact-tile__label">CV</h2>
+          <p class="contact-tile__value">Karina Zontek, CV w&nbsp;PDF</p>
+          <div class="btn-row">
+            <a class="btn btn--on-plane" href="assets/cv/Karina-Zontek-CV.pdf" download data-magnetic><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4.5 20.5h15"/></svg>Pobierz CV (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <p>© <span data-year>2026</span> Karina Zontek</p>
+      <nav aria-label="Nawigacja w stopce">
+        <ul class="footer__links" role="list">
+          <li><a href="./">Start</a></li>
+          <li><a href="o-mnie.html">O mnie</a></li>
+          <li><a href="doswiadczenie.html">Doświadczenie</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+      <button class="motion-toggle" type="button" data-motion-toggle aria-pressed="false">
+        <span class="motion-toggle__box" aria-hidden="true"></span>
+        <span data-motion-label>Bez animacji</span>
+      </button>
+    </div>
+    <a class="btn btn--accent fab-cv" href="assets/cv/Karina-Zontek-CV.pdf" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4.5 20.5h15"/></svg>
+      Pobierz CV (PDF)
+    </a>
+  </footer>
+
+  <div id="live-region" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

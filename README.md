@@ -5,15 +5,17 @@ Czysty HTML + CSS + vanilla JS, bez frameworków i bez build stepu. Hosting: Git
 ## Struktura
 
 ```
-index.html            strona główna (gotowa)
-o-mnie.html           — następny krok
-doswiadczenie.html    — następny krok
-kontakt.html          — następny krok
+index.html            strona główna
+o-mnie.html           profil, wartości, wykształcenie, umiejętności, języki, kursy
+doswiadczenie.html    stanowiska z filtrem, szkolenia i wystąpienia, galeria
+kontakt.html          telefon, e-mail, LinkedIn, Instagram, CV
 404.html              strona błędu (działa pod dowolnym adresem)
 favicon.svg
 assets/css/tokens.css kolory, typografia, odstępy, ruch (light + dark)
 assets/css/main.css   wspólne style
-assets/js/main.js     wspólny skrypt (motyw, menu, animacje, kopiowanie)
+assets/js/main.js     wspólny skrypt (motyw, menu, animacje, filtry, kopiowanie)
+assets/data/kursy.json lista kursów (strona O mnie)
+sitemap.xml, robots.txt
 assets/img/           zdjęcia (na razie placeholdery)
 assets/cv/            Karina-Zontek-CV.pdf (na razie placeholder)
 ```
@@ -27,7 +29,7 @@ assets/cv/            Karina-Zontek-CV.pdf (na razie placeholder)
 | Zdjęcia ze szkoleń | `szkolenie-01.jpg` … `szkolenie-15.jpg` (1200×900) | + krótki opis każdego zdjęcia do tekstu alt |
 | Obraz do udostępnień | `assets/img/og-image.jpg` (1200×630) | |
 | CV | `assets/cv/Karina-Zontek-CV.pdf` | |
-| Kursy | `assets/data/kursy.json` | następny krok |
+| Kursy | `assets/data/kursy.json` | na razie 3 wpisy-szablony; patrz niżej |
 
 Warianty zdjęć (z dowolnego zdjęcia źródłowego, ImageMagick):
 
@@ -39,6 +41,16 @@ for w in 480 800; do
 done
 convert portret.jpg -resize 480x portret-480.jpg
 ```
+
+## Kursy (`assets/data/kursy.json`)
+
+Każdy kurs to jeden wpis:
+
+```json
+{ "nazwa": "Nazwa kursu", "organizator": "Organizator", "rok": 2025, "kategoria": "Komunikacja" }
+```
+
+Kategorie: Biznes i sprzedaż, Komunikacja, Narzędzia cyfrowe, Kosmetologia, Zdrowie i naturoterapia, Inne. Strona sama sortuje kursy od najnowszych, buduje filtr z kategorii, które występują w pliku, i liczy kursy. Plik wczytuje się tylko z serwera (GitHub Pages); po otwarciu strony z dysku albo bez JS widać listę zapisaną w `o-mnie.html`.
 
 ## Adres strony (BASE_URL)
 
@@ -53,7 +65,7 @@ Przy przejściu na własną domenę: znajdź i zamień ten adres na `https://[DO
 - **Typografia:** Poltawski Nowy (cyfrowa wersja Antykwy Półtawskiego, kroju projektowanego z myślą o polszczyźnie) w nagłówkach + Schibsted Grotesk w tekście.
 - **Kolor:** papier podbarwiony szałwią, zielona czerń jak farba drukarska, szałwia jako płaska płaszczyzna (oś kariery), róż tylko na przyciskach i stanie aktywnym.
 - **Element charakterystyczny:** oś kariery 2007–2026 zbudowana z prawdziwych dat.
-- **Celowo pominięte** (typowe znaczniki stron generowanych przez AI): wersalikowe etykiety nad nagłówkami, separatory „·”, strzałki „→” w linkach, numeracja 01/02/03, karty z cieniem, plamy i gradienty w tle, animacja „fade-up” przy każdej sekcji.
+- **Celowo pominięte** (typowe znaczniki stron generowanych przez AI): wersalikowe etykiety nad nagłówkami, separatory „·”, strzałki „→” w linkach, numeracja 01/02/03, plamy i gradienty w tle.
 
 ## Kolory i kontrast (WCAG 2.2 AA, sprawdzone)
 
@@ -70,6 +82,10 @@ Przy przejściu na własną domenę: znajdź i zamień ten adres na `https://[DO
 
 ## Animacje
 
-- Ruch jest tylko w jednym momencie przy ładowaniu (wejście imienia, odsłonięcie portretu) i przy rysowaniu osi kariery. Poza tym reagują jedynie elementy, z których korzysta użytkownik.
-- Ustawienie systemu „ogranicz ruch” albo przycisk „Bez animacji” w stopce wyłącza cały ruch.
-- Bez JS treść jest w pełni widoczna, a nawigacja działa.
+- **Wejście strony:** imię i tytuły podstron wysuwają się spod krawędzi, portret i zdjęcia odsłaniają się od dołu, role w hero zmieniają się co 3 s (dwa pełne cykle, pauza po najechaniu).
+- **Przewijanie:** nagłówki wysuwają się spod krawędzi, treść pojawia się po kolei, paski osi kariery rosną od lewej, liczby w kaflach liczą się od zera, linia osi na stronie Doświadczenie wypełnia się w tempie przewijania, karty stanowisk nakładają się na siebie (od tabletu wzwyż).
+- **Wstęga kompetencji** na stronie głównej przesuwa się w pętli; zatrzymuje się po najechaniu i przyciskiem pauzy.
+- **Kursor (tylko mysz):** magnetyczne przyciski, karty unoszą się po najechaniu, podkreślenia linków rysują się od lewej, lekka paralaksa portretu, ślad zdjęć ze szkoleń za kursorem (Doświadczenie, desktop).
+- **Telefon:** galeria szkoleń przewija się sama co 3,5 s; dotknięcie albo przycisk pauzy ją zatrzymuje.
+- **Inne:** przejścia między podstronami, koło przy zmianie motywu, animacja „Skopiowano”, menu mobilne z wjeżdżającymi linkami.
+- Ustawienie systemu „ogranicz ruch” albo przycisk „Bez animacji” w stopce wyłącza cały ruch. Bez JS treść jest w pełni widoczna, a nawigacja działa.
