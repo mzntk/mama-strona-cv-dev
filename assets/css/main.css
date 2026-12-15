@@ -155,13 +155,11 @@ p { text-wrap: pretty; }
   padding-top: env(safe-area-inset-top);
   view-transition-name: site-header;
 }
-/* tło na pseudo-elemencie — backdrop-filter na nagłówku zamknąłby menu w jego obrysie */
+/* tło na pseudo-elemencie (pełne, bez przezroczystości — treść nie prześwituje) */
 .site-header::before {
   content: "";
   position: absolute; top: 0; right: 0; bottom: 0; left: 0; z-index: -1;
-  background: var(--header-bg);
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
+  background: var(--bg);
   border-bottom: 1px solid transparent;
   transition: border-color var(--dur-base) ease;
 }
@@ -301,6 +299,19 @@ html.menu-open { overflow: hidden; }
   box-shadow: var(--fab-shadow);
 }
 .menu-open .fab-cv { visibility: hidden; }
+/* Z JS: przycisk pojawia się dopiero, gdy na ekranie nie ma innego linku do CV ani stopki */
+.js .fab-cv {
+  transform: translateY(calc(100% + 24px));
+  visibility: hidden;
+  transition: transform var(--dur-base) var(--ease-out), visibility 0s linear var(--dur-base);
+}
+.js .fab-cv.is-shown {
+  transform: none;
+  visibility: visible;
+  transition: transform var(--dur-base) var(--ease-out), visibility 0s;
+}
+.js.menu-open .fab-cv { visibility: hidden; }
+[data-motion="reduce"] .fab-cv { transition: none !important; }
 @media (min-width: 30em) { .fab-cv { display: none; } }
 
 /* =========================================================================
